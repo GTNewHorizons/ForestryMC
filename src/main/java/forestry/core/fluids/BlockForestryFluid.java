@@ -52,12 +52,14 @@ public class BlockForestryFluid extends BlockFluidClassic {
 
     public BlockForestryFluid(Fluids forestryFluid, int flammability, boolean flammable) {
         this(forestryFluid.getFluid(), flammability, flammable, forestryFluid.getColor());
+        // The block keeps Forestry's fluid properties when another mod registered the fluid.
+        setDensity(forestryFluid.getDensity());
+        setTickRate(forestryFluid.getViscosity() / 200);
+        setTemperature(forestryFluid.getTemperature());
     }
 
     private BlockForestryFluid(Fluid fluid, int flammability, boolean flammable, Color color) {
         super(fluid, Material.water);
-
-        setDensity(fluid.getDensity());
 
         this.flammability = flammability;
         this.flammable = flammable;
