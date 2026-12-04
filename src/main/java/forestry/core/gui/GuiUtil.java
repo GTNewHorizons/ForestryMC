@@ -27,10 +27,12 @@ public class GuiUtil {
 
     public static void drawItemStack(GuiForestry<?, ?> gui, ItemStack stack, int xPos, int yPos) {
         GL11.glPushAttrib(GL11.GL_ENABLE_BIT);
+        GL11.glEnable(GL11.GL_DEPTH_TEST);
         RenderHelper.enableGUIStandardItemLighting();
 
         RenderItem itemRender = GuiForestry.getItemRenderer();
 
+        GL11.glPushMatrix();
         GL11.glTranslatef(0.0F, 0.0F, 32.0F);
         gui.setZLevel(100.0F);
         itemRender.zLevel = 100.0F;
@@ -45,6 +47,7 @@ public class GuiUtil {
         itemRender.renderItemOverlayIntoGUI(font, gui.mc.getTextureManager(), stack, xPos, yPos);
         gui.setZLevel(0.0F);
         itemRender.zLevel = 0.0F;
+        GL11.glPopMatrix();
 
         RenderHelper.disableStandardItemLighting();
         GL11.glPopAttrib();
