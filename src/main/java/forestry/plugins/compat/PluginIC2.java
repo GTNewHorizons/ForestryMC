@@ -309,7 +309,7 @@ public class PluginIC2 extends ForestryPlugin {
             FMLInterModComms.sendMessage(Constants.MOD, "add-farmable-sapling", imc);
         }
 
-        FluidStack biogas = FluidRegistry.getFluidStack("ic2biogas", 1000);
+        FluidStack biogas = FluidRegistry.getFluidStack("fluidgas.biogas", 1000);
         if (biogas != null && PluginManager.Module.ENERGY.isEnabled()) {
             FuelManager.bronzeEngineFuel.put(
                     biogas.getFluid(),
