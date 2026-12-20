@@ -11,7 +11,9 @@ package forestry.plugins;
 import static forestry.Forestry.isDreamcraftLoaded;
 
 import java.util.ArrayList;
+import java.util.EnumSet;
 import java.util.List;
+import java.util.Set;
 
 import net.minecraft.block.Block;
 import net.minecraft.init.Items;
@@ -26,6 +28,7 @@ import net.minecraftforge.fluids.Fluid;
 import net.minecraftforge.fluids.FluidRegistry;
 import net.minecraftforge.fluids.FluidStack;
 
+import cpw.mods.fml.common.Loader;
 import cpw.mods.fml.common.eventhandler.Event;
 import cpw.mods.fml.common.eventhandler.SubscribeEvent;
 import cpw.mods.fml.common.registry.GameRegistry;
@@ -55,6 +58,7 @@ import forestry.core.utils.StringUtil;
 public class PluginFluids extends ForestryPlugin {
 
     private static final List<Fluids> forestryFluidsWithBlocks = new ArrayList<>();
+    private static final Set<Fluids> GREGTECH_FLUIDS = EnumSet.of(Fluids.ETHANOL, Fluids.BIOMASS, Fluids.SEEDOIL);
 
     public static ItemRegistryFluids items;
 
@@ -66,6 +70,8 @@ public class PluginFluids extends ForestryPlugin {
         String fluidName = forestryFluid.getTag();
         boolean preRegistered = FluidRegistry.isFluidRegistered(fluidName);
         if (!preRegistered) {
+            if (isGregTechFluid(forestryFluid)) throw new IllegalStateException(
+                    "Expected GregTech to register fluid '" + fluidName + "' before Forestry");
             Fluid fluid = new Fluid(fluidName).setDensity(forestryFluid.getDensity())
                     .setViscosity(forestryFluid.getViscosity()).setTemperature(forestryFluid.getTemperature());
             FluidRegistry.registerFluid(fluid);
@@ -79,6 +85,11 @@ public class PluginFluids extends ForestryPlugin {
         if (forestryFluid.getFluid() != null) {
             createBlock(forestryFluid);
         }
+    }
+
+    private static boolean isGregTechFluid(Fluids forestryFluid) {
+        return GREGTECH_FLUIDS.contains(forestryFluid) && Loader.isModLoaded("gregtech_nh")
+                && Loader.isModLoaded("materiallib");
     }
 
     private static void createBlock(Fluids forestryFluid) {
