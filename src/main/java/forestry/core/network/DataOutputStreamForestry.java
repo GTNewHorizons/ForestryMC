@@ -106,7 +106,7 @@ public class DataOutputStreamForestry extends DataOutputStream {
             writeVarInt(-1);
         } else {
             byte[] compressed = CompressedStreamTools.compress(nbttagcompound);
-            writeVarInt((short) compressed.length);
+            writeVarInt(compressed.length);
             write(compressed);
         }
     }

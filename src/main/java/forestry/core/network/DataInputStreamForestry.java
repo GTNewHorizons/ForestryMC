@@ -1,6 +1,5 @@
 package forestry.core.network;
 
-import java.io.ByteArrayInputStream;
 import java.io.DataInputStream;
 import java.io.IOException;
 import java.io.InputStream;
@@ -12,6 +11,7 @@ import net.minecraft.inventory.IInventory;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.CompressedStreamTools;
+import net.minecraft.nbt.NBTSizeTracker;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraftforge.fluids.Fluid;
 import net.minecraftforge.fluids.FluidRegistry;
@@ -20,6 +20,9 @@ import net.minecraftforge.fluids.FluidStack;
 import cpw.mods.fml.common.registry.GameData;
 
 public class DataInputStreamForestry extends DataInputStream {
+
+    /** Same limit as vanilla's PacketBuffer. */
+    private static final long MAX_NBT_SIZE = 2097152L;
 
     public DataInputStreamForestry(InputStream in) {
         super(in);
@@ -135,9 +138,12 @@ public class DataInputStreamForestry extends DataInputStream {
         if (length < 0) {
             return null;
         } else {
+            if (length > available()) {
+                throw new InvalidObjectException("NBT length exceeds packet size");
+            }
             byte[] compressed = new byte[length];
             readFully(compressed);
-            return CompressedStreamTools.readCompressed(new ByteArrayInputStream(compressed));
+            return CompressedStreamTools.func_152457_a(compressed, new NBTSizeTracker(MAX_NBT_SIZE));
         }
     }
 
