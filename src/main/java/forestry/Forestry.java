@@ -64,7 +64,8 @@ import forestry.plugins.PluginManager;
                 + "after:IC2@[2.0.140,);"
                 + "after:Natura@[2.2.0,);"
                 + "after:HardcoreEnderExpansion;"
-                + "after:postea@[1.4.0,);")
+                + "after:postea@[1.4.0,);"
+                + "after:materiallib;")
 public class Forestry {
 
     @Mod.Instance(Constants.MOD)
