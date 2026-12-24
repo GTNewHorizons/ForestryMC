@@ -46,6 +46,8 @@ import forestry.mail.triggers.MailTriggers;
 
 public class TileTrader extends TileBase {
 
+    public static final int MAX_NAME_LENGTH = 32;
+
     private IMailAddress address;
 
     public TileTrader() {

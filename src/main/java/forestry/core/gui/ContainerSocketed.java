@@ -32,7 +32,9 @@ public abstract class ContainerSocketed<T extends TileEntity & ISocketable> exte
 
     @Override
     public void handleChipsetClickServer(int slot, EntityPlayerMP player, ItemStack itemstack) {
-        helper.handleChipsetClickServer(slot, player, itemstack);
+        if (canAccess(player)) {
+            helper.handleChipsetClickServer(slot, player, itemstack);
+        }
     }
 
     @Override
@@ -42,6 +44,8 @@ public abstract class ContainerSocketed<T extends TileEntity & ISocketable> exte
 
     @Override
     public void handleSolderingIronClickServer(int slot, EntityPlayerMP player, ItemStack itemstack) {
-        helper.handleSolderingIronClickServer(slot, player, itemstack);
+        if (canAccess(player)) {
+            helper.handleSolderingIronClickServer(slot, player, itemstack);
+        }
     }
 }

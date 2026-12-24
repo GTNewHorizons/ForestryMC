@@ -39,7 +39,9 @@ public abstract class ContainerLiquidTanksSocketed<T extends TileEntity & ILiqui
 
     @Override
     public void handlePipetteClick(int slot, EntityPlayerMP player) {
-        tanksHelper.handlePipetteClick(slot, player);
+        if (canAccess(player)) {
+            tanksHelper.handlePipetteClick(slot, player);
+        }
     }
 
     @Override
@@ -72,7 +74,9 @@ public abstract class ContainerLiquidTanksSocketed<T extends TileEntity & ILiqui
 
     @Override
     public void handleChipsetClickServer(int slot, EntityPlayerMP player, ItemStack itemstack) {
-        socketedHelper.handleChipsetClickServer(slot, player, itemstack);
+        if (canAccess(player)) {
+            socketedHelper.handleChipsetClickServer(slot, player, itemstack);
+        }
     }
 
     @Override
@@ -82,6 +86,8 @@ public abstract class ContainerLiquidTanksSocketed<T extends TileEntity & ILiqui
 
     @Override
     public void handleSolderingIronClickServer(int slot, EntityPlayerMP player, ItemStack itemstack) {
-        socketedHelper.handleSolderingIronClickServer(slot, player, itemstack);
+        if (canAccess(player)) {
+            socketedHelper.handleSolderingIronClickServer(slot, player, itemstack);
+        }
     }
 }

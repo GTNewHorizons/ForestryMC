@@ -18,6 +18,8 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.nbt.NBTTagList;
 
+import forestry.core.gui.ContainerForestry;
+
 /**
  * @author bdew
  */
@@ -36,6 +38,9 @@ public class SetRecipeCommandHandler {
         Container cont = player.openContainer;
 
         if (!isContainerClassCorrect(cont)) {
+            return;
+        }
+        if (cont instanceof ContainerForestry container && !container.canAccess(player)) {
             return;
         }
 
