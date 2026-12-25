@@ -18,6 +18,7 @@ import forestry.core.network.DataOutputStreamForestry;
 import forestry.core.network.IForestryPacketServer;
 import forestry.core.network.PacketIdServer;
 import forestry.core.network.packets.PacketCoordinates;
+import forestry.core.tiles.TileUtil;
 import forestry.mail.tiles.TileTrader;
 
 public class PacketTraderAddressRequest extends PacketCoordinates implements IForestryPacketServer {
@@ -51,8 +52,11 @@ public class PacketTraderAddressRequest extends PacketCoordinates implements IFo
     @Override
     public void onPacketData(DataInputStreamForestry data, EntityPlayerMP player) throws IOException {
         TileEntity tile = getTarget(player.worldObj);
-        if ((tile instanceof TileTrader)) {
-            ((TileTrader) tile).handleSetAddressRequest(addressName);
+        if (tile instanceof TileTrader trader && !trader.isLinked()
+                && addressName.length() <= TileTrader.MAX_NAME_LENGTH
+                && TileUtil.isUsableByPlayer(player, trader)
+                && trader.getAccessHandler().allowsAlteration(player)) {
+            trader.handleSetAddressRequest(addressName);
         }
     }
 }

@@ -34,7 +34,9 @@ public abstract class ContainerLiquidTanks<T extends TileEntity & ILiquidTankTil
 
     @Override
     public void handlePipetteClick(int slot, EntityPlayerMP player) {
-        helper.handlePipetteClick(slot, player);
+        if (canAccess(player)) {
+            helper.handlePipetteClick(slot, player);
+        }
     }
 
     @Override

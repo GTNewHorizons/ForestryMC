@@ -49,7 +49,7 @@ public abstract class ContainerItemInventory<I extends ItemInventory> extends Co
     }
 
     @Override
-    protected final boolean canAccess(EntityPlayer player) {
+    public final boolean canAccess(EntityPlayer player) {
         return canInteractWith(player);
     }
 

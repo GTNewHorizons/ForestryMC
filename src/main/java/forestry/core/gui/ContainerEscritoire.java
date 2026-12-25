@@ -67,6 +67,10 @@ public class ContainerEscritoire extends ContainerTile<TileEscritoire> implement
 
     @Override
     public void handleSelectionRequest(EntityPlayerMP player, PacketGuiSelectRequest packet) {
+        if (!canAccess(player)) {
+            return;
+        }
+
         EscritoireGame.Status status = tile.getGame().getStatus();
         if (status != EscritoireGame.Status.PLAYING) {
             return;
