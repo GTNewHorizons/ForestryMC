@@ -2,913 +2,1652 @@
 # CORE
 ####################
 
-yes=あり
-no=なし
-apiculture.effect.aggressive=攻撃性
-apiculture.effect.beatific=祝福性
-apiculture.effect.creeper=爆発性
-apiculture.effect.exploration=探求性
-apiculture.effect.glacial=氷結性
-apiculture.effect.heroic=英雄性
-apiculture.effect.ignition=炎上性
-apiculture.effect.misasmic=毒性
-apiculture.effect.misanthrope=嫌人性
-apiculture.effect.radioactive=放射性
-bees.hybrid.adj.add=蜂の
-bees.hyphen.adj.add=蜂と
-bees.drone=雄
-bees.drone.adj.add=蜂の
-bees.princess=新女王
-bees.princess.adj.add=蜂の
-bees.queen=女王
-bees.queen.adj.add=蜂の
-bees.branch.common=Common
-bees.branch.noble=Noble
-bees.branch.industrious=Industrious
-bees.branch.heroic=Heroic
-bees.branch.infernal=Infernal
-bees.branch.austere=Austere
-bees.branch.end=End
-bees.branch.vengeful=Vengeful
-bees.branch.tropical=Tropical
-bees.branch.frozen=Frozen
-bees.branch.reddened=Reddened
-bees.branch.festive=Festive
-bees.branch.agrarian=Agrarian
-bees.branch.boggy=Boggy
-bees.species.forest=Forest
-bees.species.meadows=Meadows
-bees.species.common=Common
-bees.species.cultivated=Cultivated
-bees.species.noble=Noble
-bees.species.majestic=Majestic
-bees.species.imperial=Imperial
-bees.species.diligent=Diligent
-bees.species.unweary=Unweary
-bees.species.industrious=Industrious
-bees.species.steadfast=Steadfast
-bees.species.valiant=Valiant
-bees.species.heroic=Heroic
-bees.species.sinister=Sinister
-bees.species.fiendish=Fiendish
-bees.species.demonic=Demonic
-bees.species.modest=Modest
-bees.species.frugal=Frugal
-bees.species.austere=Austere
-bees.species.tropical=Tropical
-bees.species.exotic=Exotic
-bees.species.edenic=Edenic
-bees.species.ender=Ender
-bees.species.wintry=Wintry
-bees.species.icy=Icy
-bees.species.glacial=Glacial
-bees.species.vindictive=Vindictive
-bees.species.vengeful=Vengeful
-bees.species.avenging=Avenging
-bees.species.darkened=Darkened
-bees.species.reddened=Reddened
-bees.species.omega=Omega
-bees.species.leporine=Leporine
-bees.species.rural=Rural
-bees.species.marshy=Marshy
-beemode.easy.desc=突然変異が起こる確率を上げて品種改良をやりやすくし、遺伝子疲弊を無効化します。
-beemode.normal.desc=一般的なプレイヤーに推奨される難易度です。
-beemode.hard.desc=突然変異率を少し下げ、女王バチの寿命を50%長くします。
-beemode.hardcore.desc=突然変異率を半減、寿命を500%増、繁殖率を20%減少させます。
-beemode.insane.desc=突然変異率を20%に、寿命を10倍に、繁殖率を40%減少させます。
-beverage.effect.alcoholic=アルコール性
-beverage.effect.antidote=解毒
-chat.accesslocked=(所有者) は装置をロックしています。
-chat.mail.no_mailbox=受信者は郵便箱を持っていません。
-chat.mail.not_mailable=手紙を送れません。
-chat.mail.not_postpaid=切手が不足しています。
-chat.mail.mailbox_full=受信者の郵便箱がいっぱいです。
-chat.mail.already_mailed=手紙の再発送はできません。
-chat.mail.insufficient_offer=トレードステーションはより多くを要求しています。
-chat.mail.insufficient_trade_good=トレードステーションは品切れです。
-chat.mail.insufficient_buffer=トレードステーションは満杯です。
-chat.mail.insufficient_paper=トレードステーションの用紙が切れています。
-chat.mail.insufficient_stamps=トレードステーションの切手が切れています。
-circuit.dampener.1=燃焼抑制
-circuit.electric.choke.1=降圧
-circuit.electric.efficiency.1=効率
-circuit.electric.boost.1=昇圧 I
-circuit.electric.boost.2=昇圧 II
-circuit.usage.engineTin=電気エンジン内部
-errors.unknown.desc=不明なエラー
-errors.unknown.help=おめでとう、あなたはバグを発見しました。
-errors.ok.desc=エラー無し
-errors.ok.help=何もかもうまくいっています。
-errors.invalidBiome.desc=不適切な環境
-errors.invalidBiome.help=このバイオームでは動きません。
-errors.isRaining.desc=雨天
-errors.isRaining.help=雨の降っていない時しか動きません。
-errors.notRaining.desc=雨なし
-errors.notRaining.help=雨の降っている時しか動きません。
-errors.noFuel.desc=燃料なし
-errors.noFuel.help=燃料を補給してください。
-errors.noHeat.desc=熱不足
-errors.noHeat.help=加熱剤を追加してください。
-errors.noDisposal.desc=廃棄物詰まり
-errors.noDisposal.help=廃棄物を排出するためのスペースがありません。
-errors.noResource.desc=資源不足
-errors.noResource.help=動作にはより多くの資源が供給される必要があります。
-errors.notGloomy.desc=暗さ不足
-errors.notGloomy.help=動作には光レベルが低い必要があります。
-errors.notLucid.desc=明るさ不足
-errors.notLucid.help=動作には光レベルが高い必要があります。
-errors.notDay.desc=日中でない
-errors.notDay.help=昼にしか動作しません。
-errors.notNight.desc=夜間でない
-errors.notNight.help=夜にしか動作しません。
-errors.noFlower.desc=花なし
-errors.noFlower.help=蜂は目的の花を見つけられません。
-errors.noQueen.desc=女王なし
-errors.noQueen.help=巣に女王を住まわせるか、新女王と雄を入れてください。
-errors.noDrone.desc=雄なし
-errors.noDrone.help=雄がいないと交配できません。
-errors.noSky.desc=開放感不足
-errors.noSky.help=装置の上方の空間を空けてください。
-errors.noSpace.desc=アイテム置き場不足
-errors.noSpace.help=装置のアイテム欄を空けてください。
-errors.noRecipe.desc=レシピなし
-errors.noRecipe.help=一致するレシピが発見できませんでした。
-errors.noEnergyNet.desc=電気なし
-errors.noEnergyNet.help=この世界には電気という概念が存在しません。 (IndustrialCraft²をインストールしてください)
-errors.noSpecimen.desc=分析対象なし
-errors.noSpecimen.help=分析するための試料を置いてください。
-errors.forcedCooldown.desc=強制冷却
-errors.forcedCooldown.help=エンジンが加熱しすぎたため強制的に冷却しています。
-errors.noHoney.desc=蜂蜜なし
-errors.noHoney.help=この装置を動かすには蜂蜜か甘露の雫が必要です。
-errors.notPostpaid.desc=切手が必要
-errors.notPostpaid.help=郵便サービスを利用するためにはもっと切手を貼る必要があります。
-errors.noRecipient.desc=受取人なし
-errors.noRecipient.help=送るためには受取人を指定する必要があります。
-errors.notAlphaNumeric.desc=英数字でない
-errors.notAlphaNumeric.help=文字列にはアルファベットまたは数字しか指定できません。
-errors.notUnique.desc=一意でない
-errors.notUnique.help=文字列はこの世界で唯一のものでなければなりません。別のものを指定してください。
-errors.noStamps.desc=切手なし
-errors.noStamps.help=トレードステーションは発送のために切手を必要としていますが、その切手が不足しています。
-flowers.cacti=サボテン
-flowers.end=エンド
-flowers.jungle=ジャングル
-flowers.mushroom=キノコ
-flowers.nether=ネザー
-flowers.vanilla=普通の花
-flowers.wheat=小麦
-gui.climate=気候
-gui.empty=空
-gui.temptol=(適応範囲)
-gui.temperature=温度
-gui.humidity=湿度
-gui.humidtol=(適応範囲)
-gui.unknown=不明
-gui.hybrid=交雑種
-gui.worker=働きバチ
-gui.life=寿命
-gui.beealyzer=蜂分析器
-gui.beealyzer.help=蜂を置き、餌として蜂蜜か甘露を与えます。
-gui.beealyzer.produce=入手可能な生産物
-gui.beealyzer.specialty=入手可能な特産物
-gui.beealyzer.mutations=起こりうる突然変異
-gui.beealyzer.behaviour=振る舞い
-gui.beealyzer.natural=天然
-gui.beealyzer.artificial=人工
-gui.beealyzer.generations=: 飼育下での世代数
-gui.alyzer.overview=表示可能な分析内容
-gui.general=一般的な情報
-gui.environment=環境要素
-gui.produce=生産物
-gui.evolution=突然変異
-gui.active=表現因子
-gui.inactive=潜在因子
-gui.species=種
-gui.lifespan=寿命
-gui.speed=生産速度
-gui.flowers=花の種類
-gui.fertility=繁殖力
-gui.area=活動範囲
-gui.effect=効果
-gui.nocturnal=夜間耐性
-gui.flyer=雨天耐性
-gui.cave=閉所耐性
-gui.derelict=廃棄
-gui.owner=所有者
-gui.hellish=灼熱
-gui.hot=熱暑
-gui.warm=温暖
-gui.normal=通常
-gui.cold=冷涼
-gui.icy=寒冷
-gui.arid=乾燥
-gui.damp=湿潤
-gui.energy=エネルギー
-gui.currentOutput=出力
-gui.stored=蓄積
-gui.heat=温度
-gui.habitatlocator=適正環境探知機
-gui.closetosearch=GUIを閉じると探査を開始します
-gui.didyouknow=ご存じですか
-gui.fastestspeed=最も速い
-gui.fasterspeed=より速い
-gui.fastspeed=速い
-gui.normalspeed=普通
-gui.slowspeed=遅い
-gui.slowerspeed=より遅い
-gui.slowestspeed=最も遅い
-gui.longestlife=最も長い
-gui.longerlife=より長い
-gui.longlife=長い
-gui.elongatedlife=長め
-gui.normallife=普通
-gui.shortenedlife=短め
-gui.shortlife=短い
-gui.shorterlife=より短い
-gui.shortestlife=最も短い
-gui.speciescount=種類
-gui.queens=女王
-gui.princesses=新女王
-gui.drones=雄
-gui.slots=スロット
-gui.access=アクセス
-gui.rule.shared=共有
-gui.rule.restricted=制限
-gui.rule.private=プライベート
-gui.page=ページ
-gui.maxenergy=最大エネルギー
-gui.maxenergyreceive=最大入力
-gui.noeffect=効果なし
-gui.mail.from=発
-gui.mail.to=宛
-gui.blank=白紙
-gui.mail.nametrader=トレードステーションに命名してください
-gui.mail.pleasesend=発注 :
-gui.mail.foreveryattached=単価 :
-gui.mail.nothingtotrade=トレードステーションに商品がありません。
-gui.mail.notrader=指定された名前のトレードステーションはありません。
-gui.addressee.player=プレイヤー
-gui.addressee.trader=トレードステーション
-gui.pipe.filter.closed=閉鎖
-gui.pipe.filter.anything=任意
-gui.pipe.filter.item=アイテム
-gui.pipe.filter.bee=任意の蜂
-gui.pipe.filter.drone=雄バチ
-gui.pipe.filter.princess=新女王バチ
-gui.pipe.filter.queen=女王バチ
-gui.pipe.filter.pure_breed=純血種
-gui.pipe.filter.nocturnal=夜間耐性
-gui.pipe.filter.pure_nocturnal=純血の夜間耐性
-gui.pipe.filter.flyer=雨天耐性
-gui.pipe.filter.pure_flyer=純血の雨天耐性
-gui.pipe.filter.cave=閉所耐性
-gui.pipe.filter.pure_cave=純血の閉所耐性
-gui.emptysocket=空のソケット
-hints.beebiomes.tag=バイオームを選ぼう!
-hints.beebiomes.desc=蜂には種類ごとに適切な住環境があります。蜂分析器と適正環境探知機を活用しましょう。
-hints.beebreeding.tag=蜂を交配させよう!
-hints.beebreeding.desc=異なる種の雄バチと新女王バチを交配させると新種の蜂が誕生するかもしれません。
-hints.beejubilance.tag=蜂を喜ばせよう!
-hints.beejubilance.desc=満足な環境にいる蜂しか特産品を生み出しません。蜂が好む環境かどうかを確認してください。
-hints.enginebronzefuels.tag=すべての燃料を試そう!
-hints.enginebronzefuels.desc=バイオガスエンジンでは多種多様な燃料を使用できます。バイオマス、種子油、蜂蜜、牛乳、水などです。
-hints.enginebronzeheatloss.tag=水には気をつけよう!
-hints.enginebronzeheatloss.desc=バイオガスエンジンでは水も燃料として使えますが、ひどく効率が悪い上に溶岩を常に消費します。
-hints.enginebronzeoutput.tag=燃料を選ぼう!
-hints.enginebronzeoutput.desc=バイオガスエンジンは燃料によって得られる出力が異なります。出力は 1 MJ/t から 5 MJ/t の範囲です。
-hints.pipette.tag=ピペットでタンクを空けよう
-hints.pipette.desc=マシンのタンクに液体が残っていて次の仕事に差し障るなら、ピペットを持ってクリックすることで空にすることができます。
-hints.enginecopperfuels.tag=すべての燃料を試そう!
-hints.enginecopperfuels.desc=泥炭エンジンは未処理の泥炭を使うことができますが、瀝青質の泥炭を使えば出力が倍になります。
-hints.usesofash.tag=灰を活用しよう!
-hints.usesofash.desc=灰は化学肥料や瀝青質の泥炭を作るのに使えます。
-hints.shortmead.tag=活力の源!
-hints.shortmead.desc=発酵機はバイオマスを作るだけでなく、甘露と液体蜂蜜から蜂蜜酒を作ることもできます。
-hints.generatorfuels.tag=すべての燃料を試そう!
-hints.generatorfuels.desc=バイオ発電機はバイオマスとバイオ燃料の両方を使えます。バイオ燃料を使ったほうが効率が上がります。
-hints.moistenerproducts.tag=苔石をご所望ですか?
-hints.moistenerproducts.desc=適切な原料を選べば、加湿器で苔石や苔石レンガを作れます。
-hints.enginetinbatteries.tag=電池を充電しよう!
-hints.enginetinbatteries.desc=電気エンジンは電池を使えば配線なしに動かすことができます。
-hints.energyunit.tag=マインクラフト・ジュール
-hints.energyunit.desc=エンジンの出力は MJ/t で計られます。これは「マインクラフト・ジュール毎tick (Minecraft Joule per tick)」 という意味です。1秒は20tickにあたります。
-hints.crating.tag=余剰物資を箱詰めしよう!
-hints.crating.desc=工作機の主な用途は余剰資源を梱包してコンパクトにすることです。多くのブロックやアイテムを木箱に詰めることができます。
-hints.enginebronzewaste.tag=燃料を節約しよう
-hints.enginebronzewaste.desc=泥炭エンジンと違い、スイッチを切ったバイオガスエンジンは系に取り込まれた燃料を無駄にしません。
-hints.enginecopperwaste.tag=エネルギーの浪費に注意!
-hints.enginecopperwaste.desc=泥炭エンジンはスイッチを切ったあとでもすでに燃焼を開始した燃料を燃やし続けます。にもかかわらず出力はゼロになってしまいます。
-hints.energybuffer.tag=エネルギーのバッファリング
-hints.energybuffer.desc=エンジンはターゲットに移せなかったエネルギーを少しなら内部に貯めておくことができます。
-hints.forcedcooldown.tag=過熱に注意!
-hints.forcedcooldown.desc=エンジンはエネルギーが消費されないとオーバーヒートすることがあります。エンジンが壊れる寸前まで加熱した場合、強制的に冷却されます。
-hints.cooldownloss.tag=冷却はエネルギーの損失
-hints.cooldownloss.desc=強制冷却中のエンジンは内部に貯めこまれたエネルギーを消滅させています。
-hints.beeflowers.tag=蜂には花が必要です
-hints.beeflowers.desc=どの種類の蜂も活動には近辺に花がある必要があります。たいていはありきたりな花ですが、いくつかの種類では変わった花が要求されます。
-hints.nopowerrequired.tag=動力不要
-hints.nopowerrequired.desc=この種類の装置は動作に動力を必要としていません。
-hints.accesscontrol.tag=アクセスコントロール
-hints.accesscontrol.desc=装置の所有者は3段階のアクセス制限を設定することができます。共有、制限、プライベートです。
-hints.accessrules.tag=アクセス制限のルール
-hints.accessrules.desc=「共有」アクセスの装置はだれでも使用でき、また撤去することができます。「制限」アクセスでも所有者以外が使用できます。
-hints.accesspipe.tag=パイプからのアクセス制限
-hints.accesspipe.desc=プライベートに設定された装置はパイプやチューブからのアクセスも拒否します。
-hints.flowerjungle.tag=ジャングルの花とは?
-hints.flowerjungle.desc=ジャングルの花とは、「シダ」と「つる」のことです。
-hints.flowernether.tag=ネザーの花とは?
-hints.flowernether.desc=ネザーの花とは、ネザーウォートのことです。
-hints.apiaristsuit.tag=養蜂着
-hints.apiaristsuit.desc=フル装備の養蜂用防護服で蜂からの攻撃を完全に防ぐことができるでしょう。
-hints.honeyfood.tag=豊かな食生活
-hints.honeyfood.desc=蜂蜜やそれ以外の蜂の生産品から様々な料理を作ることができます。
-hints.powerrequired.tag=エネルギーが必要!
-hints.powerrequired.desc=この装置が機能するためにはエンジン動力が必要です。エンジンを隣において動作させましょう。
-hints.powerraintank.tag=瓶詰めにはエネルギーが必要です
-hints.powerraintank.desc=雨水タンクは動力なしでも雨水を溜めますが、それを容器に入れるにはエンジン動力が要求されます。
-hints.manualpeat.tag=沼地は必要なし
-hints.manualpeat.desc=泥炭は自動化された泥炭地から得ることもできますが、ゲームを開始してすぐに手動で作ることもできます。
-hints.peatharvest.tag=泥炭の収穫
-hints.peatharvest.desc=水に隣接した沼の土は熟成すると泥炭になります。ショベルで掘って収穫しましょう。
-hints.enginetinchoke.tag=出力の調整
-hints.enginetinchoke.desc=電気エンジンは回路基板を使うことで出力を 1 MJ/t まで絞ることができ、また必要なEUもそれに合わせて少なくなります。
-hints.postage.tag=郵便料金
-hints.postage.desc=手紙を出すには切手を貼る必要があります。基本料金は1nで、一つ添付するごとに1nが加算されます。
-item.beverage.meadShort=蜂蜜酒
-item.beverage.meadCurative=治癒の蜂蜜酒
-item.circuitboard.basic=小さな回路基板
-item.circuitboard.enhanced=中ほどの回路基板
-item.circuitboard.refined=大きな回路基板
-item.comb.honey=ミツバチの巣板
-item.comb.cocoa=カカオの巣板
-item.comb.simmering=沸き立つ巣板
-item.comb.stringy=粘つく巣板
-item.comb.frozen=凍てついた巣板
-item.comb.dripping=滴る巣板
-item.comb.silky=滑らかな巣板
-item.comb.parched=乾いた巣板
-item.comb.mysterious=謎めいた巣板
-item.comb.irradiated=放射線被曝した巣板
-item.comb.powdery=粉っぽい巣板
-item.comb.reddened=赤い巣板
-item.comb.darkened=暗い巣板
-item.comb.omega=オメガ巣板
-item.comb.wheaten=小麦の巣板
-item.comb.mossy=苔むした巣板
-item.crated.adj=梱包された
-item.crated.unknown=中身の不明な木箱
-item.dissipationCharge=雨雲解消剤
-item.honeyDrop.charged=EMC蜜の雫
-item.honeyDrop.honey=蜂蜜の雫
-item.honeyDrop.omega=オメガ蜜の雫
-item.pollen.normal=花粉
-item.pollen.crystalline=結晶性の花粉
-item.propolis.normal=プロポリス
-item.propolis.sticky=粘つくプロポリス
-item.propolis.pulsating=脈動するプロポリス
-item.propolis.silky=滑らかなプロポリス
-item.thermionicTubes.ex-0=銅の電子管
-item.thermionicTubes.ex-1=スズの電子管
-item.thermionicTubes.ex-2=青銅の電子管
-item.thermionicTubes.ex-3=鉄の電子管
-item.thermionicTubes.ex-4=金の電子管
-item.thermionicTubes.ex-5=ダイヤの電子管
-item.pulsatingDust=脈動する粉末
-item.pulsatingMesh=脈動する織物
-item.silkWisp=絹糸の束
-item.wovenSilk=絹布
-item.fertilizerBio=堆肥
-item.fertilizerCompound=化学肥料
-item.apatite=リン灰石
-item.ingotCopper=銅のインゴット
-item.ingotTin=スズのインゴット
-item.ingotBronze=青銅のインゴット
-item.pipette=ピペット
-item.wrench=レンチ
-item.gearBronze=青銅の歯車
-item.bucketBiomass=バイオマス入りバケツ
-item.sturdyMachine=頑丈な筐体
-item.bioFuel=バイオ燃料
-item.bioMass=バイオマス
-item.bucketBiofuel=バイオ燃料入りバケツ
-item.liquidMilk=ミルク
-item.peat=泥炭
-item.ash=灰
-item.gearCopper=銅の歯車
-item.waterCan=水入り缶
-item.canEmpty=缶
-item.biomassCan=バイオマス入り缶
-item.biofuelCan=バイオ燃料入り缶
-item.gearTin=スズの歯車
-item.hardenedMachine=堅牢な筐体
-item.iodineCapsule=雨雲発生剤
-item.carton=ボール箱
-item.crate=木箱
-item.oakStick=含浸処理した棒
-item.woodPulp=木材パルプ
-item.kitPickaxe=ツルハシキット
-item.bronzePickaxe=サバイバリストのツルハシ
-item.brokenBronzePickaxe=壊れたツルハシ
-item.kitShovel=ショベルキット
-item.bronzeShovel=サバイバリストのショベル
-item.brokenBronzeShovel=壊れたショベル
-item.tent=サバイバリストのテント
-item.mouldyWheat=カビた小麦
-item.decayingWheat=朽ちた小麦
-item.mulch=マルチング材
-item.scoop=柄杓
-item.beeswax=蜜蝋
-item.royalJelly=ローヤルゼリー
-item.honeydew=甘露の雫
-item.waxCapsule=蝋のカプセル
-item.honeyedSlice=蜂蜜パン
-item.ambrosia=アンブロシア
-item.canOil=原油入り缶
-item.canFuel=燃料入り缶
-item.canLava=溶岩入り缶
-item.canSeedOil=種子油入り缶
-item.canHoney=蜂蜜入り缶
-item.canJuice=果汁入り缶
-item.canIce=氷入り缶
-item.honeyPot=蜜壺
-item.liquidSeedOil=種子油
-item.appleJuice=リンゴジュース
-item.liquidHoney=蜂蜜
-item.waxCapsuleWater=水入りカプセル
-item.waxCapsuleBiomass=バイオマス入りカプセル
-item.waxCapsuleBiofuel=バイオ燃料入りカプセル
-item.bituminousPeat=瀝青質の泥炭
-item.waxCapsuleOil=原油入りカプセル
-item.waxCapsuleFuel=燃料入りカプセル
-item.waxCapsuleSeedOil=種子油入りカプセル
-item.waxCapsuleHoney=蜂蜜入りカプセル
-item.waxCapsuleJuice=果汁入りカプセル
-item.waxCapsuleIce=氷入りカプセル
-item.phosphor=燐光体
-item.refractoryWax=耐熱性の蝋
-item.refractoryEmpty=耐熱性カプセル
-item.refractoryLava=溶岩入りカプセル
-item.refractoryWater=水入りカプセル
-item.refractoryBiomass=バイオマス入りカプセル
-item.refractoryBiofuel=バイオ燃料入りカプセル
-item.refractoryOil=原油入りカプセル
-item.refractoryFuel=燃料入りカプセル
-item.refractorySeedOil=種子油入りカプセル
-item.refractoryHoney=蜂蜜入りカプセル
-item.refractoryJuice=果汁入りカプセル
-item.refractoryIce=氷入りカプセル
-item.beealyzer=蜂分析器
-item.apiaristHelmet=養蜂用防護服 (面布)
-item.apiaristChest=養蜂用防護服 (上)
-item.apiaristLegs=養蜂用防護服 (下)
-item.apiaristBoots=養蜂用防護服 (長靴)
-item.biomeFinder=適正環境探知機
-item.infuser=漉し器
-item.liquidMead=蜂蜜酒
-item.imprinter=遺伝子刷り込み機
-item.solderingIron=半田ごて
-item.letters=手紙
-item.stamps.1p=1n切手
-item.stamps.2p=2n切手
-item.stamps.5p=5n切手
-item.stamps.10p=10n切手
-item.liquidGlass=液化ガラス
-item.liquidIce=クラッシュアイス
-item.scentedPaneling=芳香性の羽目板
-item.impregnatedCasing=含浸処理した筐体
-item.frameUntreated=未処理の巣枠
-item.frameImpregnated=含浸処理した巣枠
-item.frameProven=品質に定評のある巣枠
-item.iceShard=氷片
-item.waxCast=蝋の鋳型
-storage.backpack.apiarist=養蜂家のバックパック
-storage.backpack.adventurer=冒険家のバックパック
-storage.backpack.builder=大工のバックパック
-storage.backpack.digger=坑夫のバックパック
-storage.backpack.forester=樵のバックパック
-storage.backpack.hunter=狩人のバックパック
-storage.backpack.miner=鉱夫のバックパック
-storage.backpack.t2adj=編み込んだ
-tile.alveary.0=巣箱
-tile.alvearyHeater.0=巣箱の暖房機
-tile.alvearyFan.0=巣箱の冷房機
-tile.candle.0=ロウソク
-tile.engine.0=バイオガスエンジン
-tile.engine.1=泥炭エンジン
-tile.engine.2=電気エンジン
-tile.for.log1=原木
-tile.for.log2=原木
-tile.for.log3=原木
-tile.for.log4=原木
-tile.for.planks.name=木材
-tile.for.slabs1=木材ハーフブロック
-tile.for.slabs2=木材ハーフブロック
-tile.for.fences.name=フェンス
-tile.harvester.0=伐採機
-tile.harvester.1=収穫機
-tile.harvester.2=ゴムの木収穫機
-tile.harvester.3=カボチャ収穫機
-tile.harvester.4=泥炭採掘機
-tile.harvester.5=サボテン収穫機
-tile.harvester.6=キノコ収穫機
-tile.harvester.7=サトウキビ収穫機
-tile.harvester.8=ネザーウォート収穫機
-tile.machine.0=発酵機
-tile.machine.1=蒸留機
-tile.machine.2=瓶詰め機
-tile.machine.3=雨水タンク
-tile.machine.4=バイオ発電機
-tile.machine.5=工作機
-tile.machine.6=加湿器
-tile.machine.7=養蜂箱
-tile.machine.8=遠心分離機
-tile.machine.9=圧搾機
-tile.machine.11=電子管製造機
-tile.mill.0=促成機
-tile.mill.1=降雨機
-tile.mill.2=自動ツリータップ
-tile.mill.3=養蜂家のチェスト
-tile.mill.4=分析器
-tile.mill.5=郵便箱
-tile.mill.6=トレードステーション
-tile.mill.7=切手回収箱
-tile.oreCopper.1=森の蜂の巣
-tile.oreCopper.2=草原の蜂の巣
-tile.oreCopper.3=砂漠の蜂の巣
-tile.oreCopper.4=ジャングルの蜂の巣
-tile.oreCopper.5=エンドの蜂の巣
-tile.oreCopper.6=雪の蜂の巣
-tile.oreCopper.7=沼地の蜂の巣
-tile.planter.0=樹木園造成機
-tile.planter.1=畑造成機
-tile.planter.2=ゴム畑造成機
-tile.planter.3=カボチャ畑造成機
-tile.planter.4=泥炭地造成機
-tile.planter.5=キノコ畑造成機
-tile.planter.6=ネザーウォート畑造成機
-tile.resource.0=リン灰石鉱石
-tile.resource.1=銅鉱石
-tile.resource.2=スズ鉱石
-tile.soil.0=腐植土
-tile.soil.1=沼の土
-tile.stained.0=白色のステンドグラス
-tile.stained.1=橙色のステンドグラス
-tile.stained.2=赤紫色のステンドグラス
-tile.stained.3=空色のステンドグラス
-tile.stained.4=黄色のステンドグラス
-tile.stained.5=黄緑色のステンドグラス
-tile.stained.6=桃色のステンドグラス
-tile.stained.7=灰色のステンドグラス
-tile.stained.8=薄灰色のステンドグラス
-tile.stained.9=水色のステンドグラス
-tile.stained.10=紫色のステンドグラス
-tile.stained.11=青色のステンドグラス
-tile.stained.12=茶色のステンドグラス
-tile.stained.13=緑色のステンドグラス
-tile.stained.14=赤色のステンドグラス
-tile.stained.15=黒色のステンドグラス
-tile.stump.0=ロウソク
-tile.swarmer.0=分蜂器
-trigger.hasMail=郵便あり
-trigger.hasWork=稼働中
-trigger.fuel=燃料
-trigger.germlings=苗木
-trigger.resources=資源
-trigger.soil=土壌
-trigger.missingDrone=雄バチなし
-trigger.missingQueen=女王バチまたは新女王バチなし
-wood.0=唐松の
-wood.1=チークの
-wood.2=アカシアの
-wood.3=榀の
-wood.4=栗の
-wood.5=胡桃の
-wood.6=バオバブの
-wood.7=セコイアの
-wood.8=パンヤの
-wood.9=黒檀の
-wood.10=マホガニーの
-wood.11=バルサの
-wood.12=椰子の
-wood.13=チークの
-wood.14=ブージャムの
-wood.15=桜の
+death.engine.clockwork.player=%1$sは外れたゼンマイに刺されてしまった。%2$sはうっかり者の時計職人だった。
+death.engine.clockwork=%1$sは外れたゼンマイに刺されてしまった。
+
+for.beverage.effect.alcoholic=アルコール性
+for.beverage.effect.antidote=解毒
+
+for.chat.accesslocked=%sはこの装置の所有者であり、アクセスをロックしています。
+for.chat.cannotmemorizeagain=この情報はすでに記憶しています。
+for.chat.memorizednote=メモの内容を記憶し、くしゃくしゃの紙切れを処分しました。
+for.chat.memorizednote2=%1$sと%2$sを交配して%3$sを生み出す自信がつきました！
+
+for.chat.command.aliases=エイリアス: %s
+for.chat.command.list=利用可能なサブコマンド:
+for.chat.command.permlevel=権限レベル: %s
+for.chat.command.noperms=このコマンドを使用する権限がありません。
+
+for.chat.command.forestry.help=Forestry用の各種コマンド
+for.chat.command.forestry.format=書式: /%s <sub-command>
+
+for.chat.command.forestry.version.desc=- %s : バージョン情報
+for.chat.command.forestry.version.help=現在のバージョンを表示します。
+for.chat.command.forestry.version.format=書式: /%s
+
+for.chat.command.forestry.plugins.desc=- %s : Forestryプラグイン一覧
+for.chat.command.forestry.plugins.help=すべてのForestryプラグインを一覧表示します。緑は有効、赤は無効です。
+for.chat.command.forestry.plugins.format=書式: /%s
+
+for.chat.command.forestry.plugins.info.desc=- %s : 指定したプラグインの情報
+for.chat.command.forestry.plugins.info.help=指定したプラグインの情報を表示します。
+for.chat.command.forestry.plugins.info.format=書式: /%s <plugin-name>
+
+
+for.chat.help=ヘルプを表示するには '%s' と入力してください。
+for.chat.plugins.error=プラグイン %s の情報は利用できません。
+for.chat.version=Forestry %1$s (Minecraft %2$s 用)
+
+for.circuit.dampener.1=燃焼抑制
+for.circuit.dampener.1.description.1=最大出力を10 RF/tに制限します
+for.circuit.dampener.1.description.2=燃料あたりの総出力は維持されます
+for.circuit.electric.boost.1=昇圧 I
+for.circuit.electric.boost.1.description.1=出力を20 RF/t増加させます
+for.circuit.electric.boost.1.description.2=入力を7 EU/t増加させます
+for.circuit.electric.boost.2=昇圧 II
+for.circuit.electric.boost.2.description.1=出力を40 RF/t増加させます
+for.circuit.electric.boost.2.description.2=入力を15 EU/t増加させます
+for.circuit.electric.choke.1=降圧
+for.circuit.electric.choke.1.description.1=出力を10 RF/t減少させます
+for.circuit.electric.choke.1.description.2=入力を2 EU/t減少させます
+for.circuit.electric.efficiency.1=効率
+for.circuit.electric.efficiency.1.description.1=入力を1 EU/t減少させます
+for.circuit.machine.speed.boost.1=速度上昇 I
+for.circuit.machine.speed.boost.1.description.1=作業速度を12.5%上昇させます
+for.circuit.machine.speed.boost.1.description.2=消費エネルギーを5%増加させます
+for.circuit.machine.speed.boost.2=速度上昇 II
+for.circuit.machine.speed.boost.2.description.1=作業速度を25%上昇させます
+for.circuit.machine.speed.boost.2.description.2=消費エネルギーを10%増加させます
+for.circuit.machine.efficiency.1=機械効率
+for.circuit.machine.efficiency.1.description.1=消費エネルギーを10%減少させます
+
+for.circuit.layout.dummy.name=利用不可
+for.circuit.layout.dummy.usage=なし
+
+for.circuit.layout.engine.tin.name=電気エンジン
+for.circuit.layout.engine.tin.usage=電気エンジン内部
+
+for.circuit.layout.farms.managed.name=管理型農場
+for.circuit.layout.farms.managed.usage=管理型農場
+
+for.circuit.layout.farms.manual.name=手動型農場
+for.circuit.layout.farms.manual.usage=手動型農場
+
+for.circuit.layout.machine.upgrade.name=機械アップグレード
+for.circuit.layout.machine.upgrade.usage=ソケット付き機械
+
+for.flowers.cacti=サボテン
+for.flowers.end=エンド
+for.flowers.gourd=ウリ
+for.flowers.jungle=ジャングル
+for.flowers.mushrooms=キノコ
+for.flowers.nether=ネザー
+for.flowers.vanilla=普通の花
+for.flowers.wheat=小麦
+for.flowers.snow=雪
+
+fluid.bioethanol=エタノール
+fluid.biomass=バイオマス
+fluid.glass=液化ガラス
+fluid.for.honey=蜂蜜
+fluid.ice=クラッシュアイス
+fluid.juice=果汁
+fluid.short.mead=ショートミード
+fluid.mead=蜂蜜酒
+fluid.milk=ミルク
+fluid.seedoil=種子油
+tile.forestry.fluid.bioethanol.name=エタノール
+tile.forestry.fluid.biomass.name=バイオマス
+tile.forestry.fluid.glass.name=液化ガラス
+tile.forestry.fluid.for.honey.name=蜂蜜
+tile.forestry.fluid.ice.name=クラッシュアイス
+tile.forestry.fluid.juice.name=果汁
+tile.forestry.fluid.short.mead.name=ショートミード
+tile.forestry.fluid.mead.name=蜂蜜酒
+tile.forestry.fluid.milk.name=ミルク
+tile.forestry.fluid.seedoil.name=種子油
+
+for.gui.access=アクセス
+for.gui.active=表現因子
+for.gui.addressee.player=プレイヤー
+for.gui.addressee.trader=トレードステーション
+
+for.gui.alyzer.authority=発見者
+for.gui.alyzer.classification=分類
+for.gui.alyzer.extinct=絶滅種
+for.gui.alyzer.nodescription=マインクラフト百科事典にこの標本の記載は見つかりませんでした。
+for.gui.alyzer.overview=表示可能な分析内容
+
+for.gui.area=活動範囲
+for.gui.arid=乾燥
+for.gui.beach=砂浜
+
+for.gui.beealyzer.artificial=人工
+for.gui.beealyzer.behaviour=振る舞い
+for.gui.beealyzer.generations=飼育下での世代数: %s
+for.gui.beealyzer.help=蜂を置き、餌として蜂蜜か甘露を与えます。
+for.gui.beealyzer.mutations=起こりうる突然変異
+for.gui.beealyzer.natural=天然
+for.gui.beealyzer.produce=入手可能な生産物
+for.gui.beealyzer.specialty=入手可能な特産物
+for.gui.beealyzer=蜂分析器
+
+for.gui.blank=白紙
+for.gui.cave=閉所耐性
+for.gui.climate=気候
+for.gui.cold=冷涼
+for.gui.crop=作物
+for.gui.currentBiome=現在のバイオーム
+for.gui.currentOutput=出力
+for.gui.damp=湿潤
+for.gui.derelict=廃棄
+for.gui.desert=砂漠
+for.gui.didyouknow=ご存じですか
+for.gui.diurnal=昼行性
+for.gui.drones=雄
+for.gui.effect=効果
+for.gui.empty=空
+for.gui.emptysocket=空のソケット
+for.gui.socket.remove=半田ごてで取り外し可能
+for.gui.energy=エネルギー
+for.gui.environment=環境要素
+for.gui.evolution=突然変異
+for.gui.fecundated=交配済み
+for.gui.fertility=繁殖力
+for.gui.fireresist=耐火
+for.gui.flowers=花の種類
+for.gui.flyer=雨天耐性
+for.gui.flyer.tooltip=雨天耐性
+for.gui.general=一般的な情報
+for.gui.heat=温度
+for.gui.hellish=灼熱
+for.gui.hot=熱暑
+for.gui.humidity=湿度
+for.gui.humidtol=(適応範囲)
+for.gui.hybrid=交雑種
+for.gui.icy=寒冷
+for.gui.imprinter.cheater=(チーターめ！)
+for.gui.imprinter.name=遺伝子刷り込み機
+for.gui.inactive=潜在因子
+for.gui.life=寿命
+for.gui.lifespan=寿命
+for.gui.none=なし
+for.gui.normal=通常
+for.gui.jubilance=満足条件: %s
+
+for.gui.escritoire.probe=標本を調査
+for.gui.escritoire.instructions=中央に遺伝子標本を置いて開始します。左のスロットに標本を追加して調査するとヒントが得られます。
+for.gui.escritoire.attempt.number=試行回数 %s
+
+# メモはいくつでも増やせますが、count の値を正しく設定してください。
+
+for.gui.escritoire.notes.level1.count=3
+for.gui.escritoire.notes.level1.1=旅の途中で奇妙な標本を見つけた。
+for.gui.escritoire.notes.level1.2=この不思議なヤツはもっと詳しく調べる必要がある。
+for.gui.escritoire.notes.level1.3=胸が高鳴る。今すぐ研究を始めよう。
+
+for.gui.escritoire.notes.level2.count=4
+for.gui.escritoire.notes.level2.1=その驚くべき性質に目を見張った。
+for.gui.escritoire.notes.level2.2=間近で観察していたら、標本がピクッと動いた。
+for.gui.escritoire.notes.level2.3=裏側にある奇妙な模様が気になって仕方がない。
+for.gui.escritoire.notes.level2.4=調査が終われば学会中の話題をかっさらうに違いない。
+
+for.gui.escritoire.notes.level3.count=4
+for.gui.escritoire.notes.level3.1=少しつついてみたところ、興味深い新たな手がかりを見つけた。
+for.gui.escritoire.notes.level3.2=この発見に頭を掻きむしり、これまでの常識すべてを疑い始めた。
+for.gui.escritoire.notes.level3.3=見間違いかと思ったが、間違いなくそこにあったのだ。
+for.gui.escritoire.notes.level3.4=これまで見落としていた斑点により、この標本の分類に疑問が生じた。
+
+for.gui.escritoire.notes.level4.count=7
+for.gui.escritoire.notes.level4.1=あまりの苛立ちに叫び声を上げたら、家政婦が心配して書斎を覗き込んできた。
+for.gui.escritoire.notes.level4.2=発狂寸前の絶望の中、研究ノートを全部ビリビリに破り捨ててしまった！
+for.gui.escritoire.notes.level4.3=こんなの……まったく意味がわからない！
+for.gui.escritoire.notes.level4.4=そんなはずはない。さっきまではこんな挙動じゃなかったのに！
+for.gui.escritoire.notes.level4.5=大型ハンマーではかすり傷すらつかなかったので、チェーンソーを取り寄せた。
+for.gui.escritoire.notes.level4.6=誓ってもいい、あの小さくて冷酷なつぶらな瞳が間違いなく私を見つめていたのだ。
+for.gui.escritoire.notes.level4.7=今の笑い声は？笑い声が聞こえるのか？ここで笑っているのは誰だ？
+
+for.gui.escritoire.notes.success.count=5
+for.gui.escritoire.notes.success.1=エウレカ！
+for.gui.escritoire.notes.success.2=素晴らしい！私の名は歴史に刻まれるだろう！
+for.gui.escritoire.notes.success.3=同僚たちも度肝を抜かれるに違いない！
+for.gui.escritoire.notes.success.4=学会中の羨望の的になるぞ！
+for.gui.escritoire.notes.success.5=やったぞ！
+
+for.gui.escritoire.notes.failure.count=5
+for.gui.escritoire.notes.failure.1=すべてが水の泡だ。
+for.gui.escritoire.notes.failure.2=研究ノートを火にくべて燃やした。
+for.gui.escritoire.notes.failure.3=なぜだ？最初はあんなに順調だったのに……
+for.gui.escritoire.notes.failure.4=失敗だ。またしても。
+for.gui.escritoire.notes.failure.5=なんということだ……
+
+for.gui.mail.foreveryattached=単価 :
+for.gui.mail.from=発
+for.gui.mail.nametrader=トレードステーションに命名してください
+for.gui.mail.nothingtotrade=トレードステーションに商品がありません。
+for.gui.mail.notrader=指定された名前のトレードステーションはありません。
+for.gui.mail.pleasesend=発注 :
+for.gui.mail.order.attached=ご注文の品を同封いたしました。
+for.gui.mail.order.filled.one=%SENDER からの注文を1件処理しました。
+for.gui.mail.order.filled.multiple=%SENDER からの注文を%COUNT件処理しました。
+for.gui.mail.to=宛
+for.gui.mail.receive=受取
+for.gui.mail.send=発送
+
+for.gui.maxenergy=最大エネルギー
+for.gui.maxenergyreceive=最大入力
+for.gui.maxspeed=最大
+for.gui.metabolism=代謝
+for.gui.nether=ネザー
+for.gui.nocturnal=夜間耐性
+for.gui.noeffect=効果なし
+for.gui.owner=所有者
+for.gui.page=ページ
+
+for.gui.search_ingredients=アイテム検索
+for.gui.search_ingredients.internal_inventory=内部インベントリ
+for.gui.search_ingredients.player_inventory=プレイヤーインベントリ
+for.gui.search_ingredients.all_inventories=全インベントリ
+
+for.gui.pipe.filter.anything=任意
+for.gui.pipe.filter.bee=任意の蜂
+for.gui.pipe.filter.cave=閉所耐性
+for.gui.pipe.filter.closed=閉鎖
+for.gui.pipe.filter.drone=雄バチ
+for.gui.pipe.filter.flyer=雨天耐性
+for.gui.pipe.filter.item=アイテム
+for.gui.pipe.filter.nocturnal=夜間耐性
+for.gui.pipe.filter.princess=新女王バチ
+for.gui.pipe.filter.pure_breed=純血種
+for.gui.pipe.filter.pure_cave=純血の閉所耐性
+for.gui.pipe.filter.pure_flyer=純血の雨天耐性
+for.gui.pipe.filter.pure_nocturnal=純血の夜間耐性
+for.gui.pipe.filter.queen=女王バチ
+
+for.gui.plains=平原
+for.gui.princesses=新女王
+for.gui.produce=生産物
+for.gui.queens=女王
+
+for.gui.rule.private=プライベート
+for.gui.rule.restricted=制限
+for.gui.rule.shared=共有
+
+for.gui.solder.north=北
+for.gui.solder.south=南
+for.gui.solder.east=東
+for.gui.solder.west=西
+
+forestry.allele.average=平均
+forestry.allele.gigantic=超巨大
+forestry.allele.normal=普通
+
+forestry.allele.slowest=最も遅い
+forestry.allele.slower=より遅い
+forestry.allele.slow=遅い
+forestry.allele.fast=速い
+forestry.allele.faster=より速い
+forestry.allele.fastest=最も速い
+forestry.allele.maximum=最大
+
+forestry.allele.smallest=最も小さい
+forestry.allele.smaller=より小さい
+forestry.allele.small=小さい
+forestry.allele.large=大きい
+forestry.allele.larger=より大きい
+forestry.allele.largest=最も大きい
+
+forestry.allele.lowest=最も低い
+forestry.allele.lower=より低い
+forestry.allele.low=低い
+forestry.allele.high=高い
+forestry.allele.higher=より高い
+forestry.allele.highest=最も高い
+
+forestry.allele.tolerance.both1=両方 1
+forestry.allele.tolerance.both2=両方 2
+forestry.allele.tolerance.both3=両方 3
+forestry.allele.tolerance.both4=両方 4
+forestry.allele.tolerance.both5=両方 5
+forestry.allele.tolerance.down1=下 1
+forestry.allele.tolerance.down2=下 2
+forestry.allele.tolerance.down3=下 3
+forestry.allele.tolerance.down4=下 4
+forestry.allele.tolerance.down5=下 5
+forestry.allele.tolerance.none=なし
+forestry.allele.tolerance.up1=上 1
+forestry.allele.tolerance.up2=上 2
+forestry.allele.tolerance.up3=上 3
+forestry.allele.tolerance.up4=上 4
+forestry.allele.tolerance.up5=上 5
+
+forestry.allele.lifespan.shortest=最も短い
+forestry.allele.lifespan.shorter=より短い
+forestry.allele.lifespan.short=短い
+forestry.allele.lifespan.shortened=短め
+forestry.allele.lifespan.normal=普通
+forestry.allele.lifespan.elongated=長め
+forestry.allele.lifespan.long=長い
+forestry.allele.lifespan.longer=より長い
+forestry.allele.lifespan.longest=最も長い
+
+for.gui.size=大きさ
+for.gui.slots=%USED/%SIZE スロット
+for.gui.species=種
+for.gui.speciescount=種類
+for.gui.speed=生産速度
+for.gui.pollination=受粉速度
+for.gui.stored=蓄積
+for.gui.temperature=温度
+for.gui.tolerance=耐性
+for.gui.temptol=(適応範囲)
+for.gui.tooltip.tmi=Shiftキーで詳細を表示
+for.gui.tooltip.tml=Ctrlキーで解説を表示
+for.gui.triple=3倍
+for.gui.unknown=不明な遺伝子
+for.gui.warm=温暖
+for.gui.water=水
+for.gui.worker=働きバチ
+
+for.hints.accesscontrol.desc=装置の所有者は3段階のアクセス制限を設定することができます。共有、制限、プライベートです。
+for.hints.accesscontrol.tag=アクセスコントロール
+for.hints.accesspipe.desc=プライベートに設定された装置はパイプやチューブからのアクセスも拒否します。
+for.hints.accesspipe.tag=パイプからのアクセス制限
+for.hints.accessrules.desc=「共有」アクセスの装置はだれでも使用でき、また撤去することができます。「制限」アクセスでも所有者以外が使用できます。
+for.hints.accessrules.tag=アクセス制限のルール
+for.hints.apiaristsuit.desc=フル装備の養蜂用防護服で蜂からの悪影響を完全に防ぐことができます。
+for.hints.apiaristsuit.tag=養蜂着
+for.hints.beebiomes.desc=蜂には種類ごとに適切な住環境があります。蜂分析器と適正環境探知機を活用しましょう。
+for.hints.beebiomes.tag=バイオームを選ぼう！
+for.hints.beebreeding.desc=異なる種の雄バチと新女王バチを交配させると新種の蜂が誕生するかもしれません。
+for.hints.beebreeding.tag=蜂を交配させよう！
+for.hints.beeflowers.desc=どの種類の蜂も活動には近辺に花がある必要があります。たいていはありきたりな花ですが、いくつかの種類では変わった花が要求されます。
+for.hints.beeflowers.tag=蜂には花が必要です
+for.hints.beejubilance.desc=満足な環境にいる蜂しか特産品を生み出しません。蜂分析器の分析結果で満足条件を確認してください。
+for.hints.beejubilance.tag=蜂を喜ばせよう！
+for.hints.cooldownloss.desc=強制冷却中のエンジンは内部に貯め込まれたエネルギーを大きく失います。
+for.hints.cooldownloss.tag=冷却はエネルギーの損失
+for.hints.crating.desc=工作機の主な用途は余剰資源を梱包してコンパクトにすることです。多くのブロックやアイテムを木箱に詰めることができます。
+for.hints.crating.tag=余剰物資を箱詰めしよう！
+for.hints.energybuffer.desc=エンジンはターゲットに移せなかったエネルギーを少しなら内部に貯めておくことができます。
+for.hints.energybuffer.tag=エネルギーのバッファリング
+for.hints.energyunit.desc=エンジンの出力は RF/t で計られます。これは「レッドストーン・フラックス毎tick (Redstone Flux per tick)」という意味です。1秒は20tickにあたります。
+for.hints.energyunit.tag=レッドストーン・フラックス！
+for.hints.enginebronzefuels.desc=バイオガスエンジンでは多種多様な燃料を使用できます。バイオマス、種子油、蜂蜜、牛乳、水などです。
+for.hints.enginebronzefuels.tag=すべての燃料を試そう！
+for.hints.enginebronzeheatloss.desc=バイオガスエンジンでは水も燃料として使えますが、ひどく効率が悪い上に溶岩を常に消費します。
+for.hints.enginebronzeheatloss.tag=水には気をつけよう！
+for.hints.enginebronzeoutput.desc=バイオガスエンジンは燃料によって得られる出力が異なります。出力は 10 RF/t から 50 RF/t の範囲です。
+for.hints.enginebronzeoutput.tag=燃料を選ぼう！
+for.hints.enginebronzewaste.desc=泥炭エンジンと違い、スイッチを切ったバイオガスエンジンは系に取り込まれたバイオマスを無駄にしません。
+for.hints.enginebronzewaste.tag=燃料を節約しよう
+for.hints.enginecopperfuels.desc=泥炭エンジンは未処理の泥炭を使うことができますが、瀝青質の泥炭を使えば出力が倍になります。
+for.hints.enginecopperfuels.tag=すべての燃料を試そう！
+for.hints.enginecopperwaste.desc=泥炭エンジンはスイッチを切ったあとでもすでに燃焼を開始した泥炭を燃やし続け、エネルギーを生み出さずに消費します。
+for.hints.enginecopperwaste.tag=エネルギーの浪費に注意！
+for.hints.enginetinbatteries.desc=電気エンジンは電池を使えば配線なしに動かすことができます。
+for.hints.enginetinbatteries.tag=電池を充電しよう！
+for.hints.enginetinchoke.desc=電気エンジンは回路基板を使うことで出力を 10 RF/t まで絞ることができ、また必要なエネルギーもそれに合わせて少なくなります。
+for.hints.enginetinchoke.tag=出力の調整
+for.hints.flowerjungle.desc=ジャングルの花とは、「シダ」と「つる」のことです。
+for.hints.flowerjungle.tag=ジャングルの花とは？
+for.hints.flowernether.desc=ネザーの花とは、ネザーウォートのことです。
+for.hints.flowernether.tag=ネザーの花とは？
+for.hints.forcedcooldown.desc=エンジンはエネルギーが消費されないとオーバーヒートすることがあります。融点に達するまで加熱した場合、強制的に冷却されます。
+for.hints.forcedcooldown.tag=過熱に注意！
+for.hints.generatorfuels.desc=バイオ発電機はバイオマスとエタノールの両方を使えます。エタノールを使ったほうが最も効率が上がります。
+for.hints.generatorfuels.tag=すべての燃料を試そう！
+for.hints.habitatlocatoruse.desc=しばらく待つと、適正環境探知機は最も近い適したバイオームの方角を真っ直ぐ指します。見つかると針が回転します。
+for.hints.habitatlocatoruse.tag=適正環境探知機の使い方！
+for.hints.honeyfood.desc=蜂蜜やそれ以外の蜂の生産品から様々な料理を作ることができます。
+for.hints.honeyfood.tag=豊かな食生活
+for.hints.manualpeat.desc=泥炭は自動化された泥炭地から得ることもできますが、ゲームを開始してすぐに手動で少し収穫してみるのもよいでしょう。
+for.hints.manualpeat.tag=沼地は必要なし
+for.hints.moistenerproducts.desc=適切な原料を選べば、加湿器で苔石や苔石レンガを作れます。
+for.hints.moistenerproducts.tag=苔石をご所望ですか？
+for.hints.nopowerrequired.desc=この種類の装置は動作に動力を必要としていません。
+for.hints.nopowerrequired.tag=動力不要
+for.hints.peatharvest.desc=水に隣接した沼の土は熟成すると泥炭になります。ショベルで掘って収穫しましょう。
+for.hints.peatharvest.tag=泥炭の収穫
+for.hints.pipette.desc=マシンのタンクに液体が残っていて困っているなら、ピペットでタンクをクリックすることで空にすることができます。
+for.hints.pipette.tag=ピペットでタンクを空けよう
+for.hints.postage.desc=手紙を出すには切手を貼る必要があります。基本料金は1nで、一つ添付するごとに1nが加算されます。
+for.hints.postage.tag=郵便料金
+for.hints.powerraintank.desc=雨水タンクは動力なしでも雨水を溜めますが、それを容器に入れるにはエンジン動力が要求されます。
+for.hints.powerraintank.tag=瓶詰めにはエネルギーが必要です
+for.hints.powerrequired.desc=この装置が機能するためにはエンジン動力が必要です。エンジンを隣に置いて動作させましょう。
+for.hints.powerrequired.tag=エネルギーが必要！
+for.hints.shortmead.desc=発酵機はバイオマスを作るだけでなく、甘露と液体蜂蜜からショートミードを作ることもできます。
+for.hints.shortmead.tag=活力の源！
+for.hints.usesofash.desc=灰は化学肥料を作るのに使え、また瀝青質の泥炭を精製するのにも必要です。
+for.hints.usesofash.tag=灰を活用しよう！
+
+for.item.crated.grammar=梱包された%s
+for.item.crated.unknown=中身の不明な木箱
+item.cratedAcaciaSapling.name=梱包されたアカシアの苗木
+item.cratedAcaciaWood.name=梱包されたアカシアの原木
+item.cratedApples.name=梱包されたリンゴ
+item.cratedAsh.name=梱包された灰
+item.cratedBeeswax.name=梱包された蜜蝋
+item.cratedBirchSapling.name=梱包されたシラカバの苗木
+item.cratedBirchWood.name=梱包されたシラカバの原木
+item.cratedBogearth.name=梱包された沼の土
+item.cratedBrass.name=梱包された青銅のインゴット
+item.cratedBrick.name=梱包されたレンガ
+item.cratedCacti.name=梱包されたサボテン
+item.cratedCarrots.name=梱包されたニンジン
+item.cratedCharcoal.name=梱包された木炭
+item.cratedCherry.name=梱包されたサクランボ
+item.cratedChestnut.name=梱包されたクリ
+item.cratedClay.name=梱包された粘土
+item.cratedCoal.name=梱包された石炭
+item.cratedCobblestone.name=梱包された丸石
+item.cratedCocoaComb.name=梱包されたカカオの巣板
+item.cratedCookies.name=梱包されたクッキー
+item.cratedCrystallinePollen.name=梱包された結晶性の花粉
+item.cratedDarkOakSapling.name=梱包されたダークオークの苗木
+item.cratedDarkOakWood.name=梱包されたダークオークの原木
+item.cratedDates.name=梱包されたナツメヤシ
+item.cratedDirt.name=梱包された土
+item.cratedDrippingCombs.name=梱包された滴る巣板
+item.cratedFertilizer.name=梱包された化学肥料
+item.cratedFrozenCombs.name=梱包された凍てついた巣板
+item.cratedGlowstone.name=梱包されたグロウストーンダスト
+item.cratedGravel.name=梱包された砂利
+item.cratedHoneycombs.name=梱包されたミツバチの巣板
+item.cratedHoneydew.name=梱包された甘露の雫
+item.cratedHumus.name=梱包された腐植土
+item.cratedJungleSapling.name=梱包されたジャングルの苗木
+item.cratedJungleWood.name=梱包されたジャングルの原木
+item.cratedLapis.name=梱包されたラピスラズリ
+item.cratedLemon.name=梱包されたレモン
+item.cratedMellowCombs.name=梱包された芳醇な巣板
+item.cratedMossyCombs.name=梱包された苔むした巣板
+item.cratedMulch.name=梱包されたマルチング材
+item.cratedMycelium.name=梱包された菌糸
+item.cratedMysteriousCombs.name=梱包された謎めいた巣板
+item.cratedNaturaBarley.name=梱包された大麦
+item.cratedNaturaBerryBlack.name=梱包されたブラックベリー
+item.cratedNaturaBerryBlight.name=梱包されたブライトベリー
+item.cratedNaturaBerryBlue.name=梱包されたブルーベリー
+item.cratedNaturaBerryDusk.name=梱包されたダスクベリー
+item.cratedNaturaBerryMalo.name=梱包されたマロベリー
+item.cratedNaturaBerryRasp.name=梱包されたラズベリー
+item.cratedNaturaBerrySky.name=梱包されたスカイベリー
+item.cratedNaturaBerrySting.name=梱包されたスティングベリー
+item.cratedNaturaBlockHeatsand.name=梱包されたヒートサンド
+item.cratedNaturaBlockTainted.name=梱包された汚染土
+item.cratedNaturaBlueGlowshroom.name=梱包された青のグロウシュルーム
+item.cratedNaturaGreenGlowshroom.name=梱包された緑のグロウシュルーム
+item.cratedNaturaLogBloodwood.name=梱包されたブラッドウッド
+item.cratedNaturaLogDarkwood.name=梱包されたダークウッド
+item.cratedNaturaLogEucalyptus.name=梱包されたユーカリの原木
+item.cratedNaturaLogFusewood.name=梱包されたフューズウッド
+item.cratedNaturaLogGhostwood.name=梱包されたゴーストウッド
+item.cratedNaturaLogHopseed.name=梱包されたホップシードの原木
+item.cratedNaturaLogSakura.name=梱包されたサクラの原木
+item.cratedNaturaLogWillow.name=梱包されたヤナギの原木
+item.cratedNaturaPotashApple.name=梱包されたカリウムリンゴ
+item.cratedNaturaPurpleGlowshroom.name=梱包された紫のグロウシュルーム
+item.cratedNaturaSaplingBlood.name=梱包されたブラッドウッドの苗木
+item.cratedNaturaSaplingDarkwood.name=梱包されたダークウッドの苗木
+item.cratedNaturaSaplingEucalyptus.name=梱包されたユーカリの苗木
+item.cratedNaturaSaplingFusewood.name=梱包されたフューズウッドの苗木
+item.cratedNaturaSaplingGhostwood.name=梱包されたゴーストウッドの苗木
+item.cratedNaturaSaplingHopseed.name=梱包されたホップシードの苗木
+item.cratedNaturaSaplingMaple.name=梱包されたカエデの苗木
+item.cratedNaturaSaplingPurpleheart.name=梱包されたアマランスの苗木
+item.cratedNaturaSaplingRedwood.name=梱包されたレッドウッドの苗木
+item.cratedNaturaSaplingSakura.name=梱包されたサクラの苗木
+item.cratedNaturaSaplingSilverbell.name=梱包されたシルバーベルの苗木
+item.cratedNaturaSaplingTiger.name=梱包されたタイガーウッドの苗木
+item.cratedNaturaSaplingWillow.name=梱包されたヤナギの苗木
+item.cratedNetherbrick.name=梱包されたネザーレンガ
+item.cratedNetherrack.name=梱包されたネザーラック
+item.cratedNetherwart.name=梱包されたネザーウォート
+item.cratedObsidian.name=梱包された黒曜石
+item.cratedPapaya.name=梱包されたパパイヤ
+item.cratedParchedCombs.name=梱包された乾いた巣板
+item.cratedPeat.name=梱包された泥炭
+item.cratedPhosphor.name=梱包された燐光体
+item.cratedPlum.name=梱包されたスモモ
+item.cratedPodzol.name=梱包されたポドゾル
+item.cratedPollen.name=梱包された花粉
+item.cratedPotatoes.name=梱包されたジャガイモ
+item.cratedPowderyCombs.name=梱包された粉っぽい巣板
+item.cratedPropolis.name=梱包されたプロポリス
+item.cratedRedSand.name=梱包された赤い砂
+item.cratedRedstone.name=梱包されたレッドストーン
+item.cratedReeds.name=梱包されたサトウキビ
+item.cratedRefractoryWax.name=梱包された耐熱性の蝋
+item.cratedResin.name=梱包された樹液
+item.cratedRoyalJelly.name=梱包されたローヤルゼリー
+item.cratedRubber.name=梱包されたゴム
+item.cratedSand.name=梱包された砂
+item.cratedSandstone.name=梱包された砂岩
+item.cratedSaplings.name=梱包されたオークの苗木
+item.cratedScrap.name=梱包されたスクラップ
+item.cratedSeeds.name=梱包された種
+item.cratedSilkyCombs.name=梱包された滑らかな巣板
+item.cratedSilver.name=梱包された銀インゴット
+item.cratedSimmeringCombs.name=梱包された沸き立つ巣板
+item.cratedSoulsand.name=梱包されたソウルサンド
+item.cratedSpruceSapling.name=梱包されたトウヒの苗木
+item.cratedSpruceWood.name=梱包されたトウヒの原木
+item.cratedStone.name=梱包された石
+item.cratedStringyCombs.name=梱包された粘つく巣板
+item.cratedWalnut.name=梱包されたクルミ
+item.cratedWheat.name=梱包された小麦
+item.cratedWheatenCombs.name=梱包された小麦の巣板
+item.cratedWood.name=梱包されたオークの原木
+
+for.no=なし
+
+for.researchNote.chance.highest=最高
+for.researchNote.chance.higher=かなり高い
+for.researchNote.chance.high=高い
+for.researchNote.chance.normal=普通
+for.researchNote.chance.low=低い
+for.researchNote.chance.lowest=最低
+for.researchNote.error.0=滲んだ走り書きを解読することはできません。
+for.researchNote.error.1=このメモは判読不能になり、価値がなくなりました。
+for.researchNote.discovered.0=§a種を研究しました！
+for.researchNote.discovered.1=§e'%1$s'§7 (%2$s)
+for.researchNote.discovery.0=§a突然変異を発見しました！
+for.researchNote.discovery.1=§e'%SPEC1'§7 と §e'%SPEC2'§7。
+for.researchNote.discovery.2=成功確率は §9%s§7 です。
+for.researchNote.discovery.3=新種は §d'%s'§7 です。
+
+for.mutation.condition.biome.single=%s バイオーム内で発生します。
+for.mutation.condition.biome.multiple=次のようなバイオーム内で発生します: %s
+for.mutation.condition.daytime.day=日中に発生します。
+for.mutation.condition.daytime.night=夜間に発生します。
+for.mutation.condition.humidity.range=湿度が %LOW から %HIGH の間である必要があります。
+for.mutation.condition.humidity.single=湿度が %s である必要があります。
+for.mutation.condition.temperature.range=温度が %LOW から %HIGH の間である必要があります。
+for.mutation.condition.temperature.single=温度が %s である必要があります。
+for.mutation.condition.resource=土台として %s が必要です。
+for.mutation.condition.date=%START から %END の間に発生します。
+
+for.storage.backpack.mode.locked=(ロック)
+for.storage.backpack.mode.receiving=(回収)
+for.storage.backpack.mode.resupply=(補充)
+
+for.trigger.hasMail=郵便あり
+for.trigger.hasWork=稼働中
+for.trigger.lowFuel=燃料
+for.trigger.lowGermlings=苗木
+for.trigger.lowInput=入力
+for.trigger.lowPaper=紙
+for.trigger.lowResources=資源
+for.trigger.lowStamps=切手
+for.trigger.mailBuffer=バッファ
+for.trigger.missingDrone=雄バチなし
+for.trigger.missingQueen=女王バチまたは新女王バチなし
+for.trigger.noFrames=巣枠なし
+
+for.yes=あり
+
+item.for.adventurerBag.name=冒険家のバックパック
+item.for.adventurerBagT2.name=編み込んだ冒険家のバックパック
+item.for.ambrosia.name=アンブロシア
+item.for.apatite.name=リン灰石
+
+item.for.coinBag.name=コイン収集家のバックパック
+item.for.coinBagT2.name=編み込んだコイン収集家のバックパック
+
+item.for.apiaristBag.name=養蜂家のバックパック
+item.for.apiaristBoots.name=養蜂用防護服 (長靴)
+item.for.apiaristChest.name=養蜂用防護服 (上)
+item.for.apiaristHelmet.name=養蜂用防護服 (面布)
+item.for.apiaristLegs.name=養蜂用防護服 (下)
+
+item.for.ash.name=灰
+
+item.for.beealyzer.name=蜂分析器
+item.for.habitatLocator.name=適正環境探知機
+
+item.for.cart.beehouse.name=ビーハウス付きトロッコ
+item.for.cart.apiary.name=養蜂箱付きトロッコ
+
+item.for.beeCombs.name=巣板
+item.for.beeCombs.cocoa.name=カカオの巣板
+item.for.beeCombs.darkened.name=暗い巣板
+item.for.beeCombs.dripping.name=滴る巣板
+item.for.beeCombs.frozen.name=凍てついた巣板
+item.for.beeCombs.honey.name=ミツバチの巣板
+item.for.beeCombs.irradiated.name=放射線被曝した巣板
+item.for.beeCombs.mellow.name=芳醇な巣板
+item.for.beeCombs.mossy.name=苔むした巣板
+item.for.beeCombs.mysterious.name=謎めいた巣板
+item.for.beeCombs.omega.name=オメガ巣板
+item.for.beeCombs.parched.name=乾いた巣板
+item.for.beeCombs.powdery.name=粉っぽい巣板
+item.for.beeCombs.reddened.name=赤い巣板
+item.for.beeCombs.silky.name=滑らかな巣板
+item.for.beeCombs.simmering.name=沸き立つ巣板
+item.for.beeCombs.stringy.name=粘つく巣板
+item.for.beeCombs.wheaten.name=小麦の巣板
+
+item.for.beeswax.name=蜜蝋
+
+item.for.beverage.name=蜂蜜酒
+item.for.beverage.meadCurative.name=治癒の蜂蜜酒
+item.for.beverage.meadShort.name=ショートミード
+item.for.beverage.mead.name=蜂蜜酒
+
+item.for.biomeFinder.name=適正環境探知機
+item.for.bituminousPeat.name=瀝青質の泥炭
+item.for.brokenBronzePickaxe.name=壊れたツルハシ
+item.for.brokenBronzeShovel.name=壊れたショベル
+item.for.bronzePickaxe.name=サバイバリストのツルハシ
+item.for.bronzeShovel.name=サバイバリストのショベル
+item.for.builderBag.name=大工のバックパック
+item.for.builderBagT2.name=編み込んだ大工のバックパック
+
+item.for.bucketEthanol.name=エタノール入りバケツ
+item.for.bucketBiomass.name=バイオマス入りバケツ
+item.for.bucketHoney.name=蜂蜜入りバケツ
+item.for.bucketIce.name=クラッシュアイス入りバケツ
+item.for.bucketJuice.name=果汁入りバケツ
+item.for.bucketSeedOil.name=種子油入りバケツ
+item.for.bucketGlass.name=液化ガラス入りバケツ
+item.for.bucketShortMead.name=ショートミード入りバケツ
+item.for.bucketMead.name=蜂蜜酒入りバケツ
+
+item.for.canEmpty.name=缶
+item.for.canEthanol.name=エタノール入り缶
+item.for.canBiomass.name=バイオマス入り缶
+item.for.canFuel.name=燃料入り缶
+item.for.canHoney.name=蜂蜜入り缶
+item.for.canIce.name=氷入り缶
+item.for.canJuice.name=果汁入り缶
+item.for.canLava.name=溶岩入り缶
+item.for.canMead.name=蜂蜜酒入り缶
+item.for.canOil.name=原油入り缶
+item.for.canSeedOil.name=種子油入り缶
+item.for.canShortMead.name=ショートミード入り缶
+item.for.carton.name=ボール箱
+
+item.for.chipsets.name=回路基板
+item.for.circuitboard.basic.name=小さな回路基板
+item.for.circuitboard.enhanced.name=中ほどの回路基板
+item.for.circuitboard.intricate.name=複雑な回路基板
+item.for.circuitboard.refined.name=大きな回路基板
+
+item.for.craftingMaterial.name=クラフト素材
+item.for.craftingMaterial.dissipationCharge.name=雨雲解消剤
+item.for.craftingMaterial.iceShard.name=氷片
+item.for.craftingMaterial.pulsatingDust.name=脈動する粉末
+item.for.craftingMaterial.pulsatingMesh.name=脈動する織物
+item.for.craftingMaterial.scentedPaneling.name=芳香性の羽目板
+item.for.craftingMaterial.silkWisp.name=絹糸の束
+item.for.craftingMaterial.wovenSilk.name=絹布
+
+item.for.crate.name=木箱
+item.for.decayingWheat.name=朽ちた小麦
+item.for.diggerBag.name=坑夫のバックパック
+item.for.diggerBagT2.name=編み込んだ坑夫のバックパック
+
+item.for.fertilizerBio.name=堆肥
+item.for.fertilizerCompound.name=化学肥料
+item.for.foresterBag.name=樵のバックパック
+item.for.foresterBagT2.name=編み込んだ樵のバックパック
+
+item.for.frameImpregnated.name=含浸処理した巣枠
+item.for.frameProven.name=品質に定評のある巣枠
+item.for.frameUntreated.name=未処理の巣枠
+
+for.frame.tooltip.durability=耐久値:
+for.frame.tooltip.territory=活動範囲:
+for.frame.tooltip.mutationRate=突然変異率:
+for.frame.tooltip.lifespan=寿命:
+for.frame.tooltip.production=生産速度:
+for.frame.tooltip.flowering=受粉速度:
+for.frame.tooltip.geneticDecay=遺伝子疲弊:
+
+item.for.fruits.name=果実
+item.for.fruits.cherry.name=サクランボ
+item.for.fruits.chestnut.name=クリ
+item.for.fruits.dates.name=ナツメヤシ
+item.for.fruits.lemon.name=レモン
+item.for.fruits.papaya.name=パパイヤ
+item.for.fruits.plum.name=スモモ
+item.for.fruits.walnut.name=クルミ
+
+item.for.gearBronze.name=青銅の歯車
+item.for.gearCopper.name=銅の歯車
+item.for.gearTin.name=スズの歯車
+
+item.for.hardenedMachine.name=堅牢な筐体
+
+item.for.honeydew.name=甘露の雫
+
+item.for.honeyDrop.name=蜜の雫
+item.for.honeyDrop.charged.name=EMC蜜の雫
+item.for.honeyDrop.honey.name=蜂蜜の雫
+item.for.honeyDrop.omega.name=オメガ蜜の雫
+item.for.honeyedSlice.name=蜂蜜パン
+
+item.for.honeyPot.name=蜜壺
+item.for.hunterBag.name=狩人のバックパック
+item.for.hunterBagT2.name=編み込んだ狩人のバックパック
+
+item.for.impregnatedCasing.name=含浸処理した筐体
+item.for.imprinter.name=遺伝子刷り込み機
+item.for.infuser.name=漉し器
+
+item.for.ingotBronze.name=青銅のインゴット
+item.for.ingotCopper.name=銅のインゴット
+item.for.ingotTin.name=スズのインゴット
+
+item.for.iodineCapsule.name=雨雲発生剤
+item.for.kitPickaxe.name=ツルハシキット
+item.for.kitShovel.name=ショベルキット
+item.for.letters.name=手紙
+
+item.for.minerBag.name=鉱夫のバックパック
+item.for.minerBagT2.name=編み込んだ鉱夫のバックパック
+
+item.for.mouldyWheat.name=カビた小麦
+item.for.mulch.name=マルチング材
+item.for.naturalistHelmet.name=眼鏡
+item.for.oakStick.name=含浸処理した棒
+item.for.peat.name=泥炭
+item.for.phosphor.name=燐光体
+item.for.phosphoricIodineCapsule.name=リン配合の雨雲発生剤
+item.for.pipette.name=ピペット
+
+item.for.pollenFertile.name=受粉用の花粉
+item.for.pollen.name=花粉
+item.for.pollen.crystalline.name=結晶性の花粉
+item.for.pollen.normal.name=花粉
+
+item.for.propolis.name=プロポリス
+item.for.propolis.normal.name=プロポリス
+item.for.propolis.pulsating.name=脈動するプロポリス
+item.for.propolis.silky.name=滑らかなプロポリス
+item.for.propolis.sticky.name=粘つくプロポリス
+
+item.for.refractoryEthanol.name=エタノール入りカプセル
+item.for.refractoryBiomass.name=バイオマス入りカプセル
+item.for.refractoryEmpty.name=耐熱性カプセル
+item.for.refractoryFuel.name=燃料入りカプセル
+item.for.refractoryHoney.name=蜂蜜入りカプセル
+item.for.refractoryIce.name=氷入りカプセル
+item.for.refractoryJuice.name=果汁入りカプセル
+item.for.refractoryLava.name=溶岩入りカプセル
+item.for.refractoryMead.name=蜂蜜酒入りカプセル
+item.for.refractoryOil.name=原油入りカプセル
+item.for.refractorySeedOil.name=種子油入りカプセル
+item.for.refractoryShortMead.name=ショートミード入りカプセル
+item.for.refractoryWater.name=水入りカプセル
+item.for.refractoryWax.name=耐熱性の蝋
+
+item.for.researchNote.name=%sの研究メモ
+item.for.royalJelly.name=ローヤルゼリー
+item.for.scoop.name=柄杓
+item.for.solderingIron.name=半田ごて
+
+item.for.stamps.1n.name=1n切手
+item.for.stamps.2n.name=2n切手
+item.for.stamps.5n.name=5n切手
+item.for.stamps.10n.name=10n切手
+item.for.stamps.20n.name=20n切手
+item.for.stamps.50n.name=50n切手
+item.for.stamps.100n.name=100n切手
+item.for.stamps.name=切手
+
+item.for.sturdyMachine.name=頑丈な筐体
+item.for.tent.name=サバイバリストのテント
+
+item.for.thermionicTubes.name=電子管
+item.for.thermionicTubes.ex-0.name=銅の電子管
+item.for.thermionicTubes.ex-1.name=スズの電子管
+item.for.thermionicTubes.ex-2.name=青銅の電子管
+item.for.thermionicTubes.ex-3.name=鉄の電子管
+item.for.thermionicTubes.ex-4.name=金の電子管
+item.for.thermionicTubes.ex-5.name=ダイヤの電子管
+item.for.thermionicTubes.ex-6.name=黒曜石の電子管
+item.for.thermionicTubes.ex-7.name=ブレイズの電子管
+item.for.thermionicTubes.ex-8.name=ゴムの電子管
+item.for.thermionicTubes.ex-9.name=エメラルドの電子管
+item.for.thermionicTubes.ex-10.name=リン灰石の電子管
+item.for.thermionicTubes.ex-11.name=ラピスの電子管
+item.for.thermionicTubes.ex-12.name=エンダーの電子管
+item.for.thermionicTubes.ex-13.name=ウラン238の電子管
+
+item.for.treealyzer.name=樹木分析器
+
+item.for.canWater.name=水入り缶
+
+item.for.waxCapsule.name=蝋のカプセル
+item.for.waxCapsuleEthanol.name=エタノール入りカプセル
+item.for.waxCapsuleBiomass.name=バイオマス入りカプセル
+item.for.waxCapsuleFuel.name=燃料入りカプセル
+item.for.waxCapsuleHoney.name=蜂蜜入りカプセル
+item.for.waxCapsuleIce.name=氷入りカプセル
+item.for.waxCapsuleJuice.name=果汁入りカプセル
+item.for.waxCapsuleMead.name=蜂蜜酒入りカプセル
+item.for.waxCapsuleOil.name=原油入りカプセル
+item.for.waxCapsuleSeedOil.name=種子油入りカプセル
+item.for.waxCapsuleShortMead.name=ショートミード入りカプセル
+item.for.waxCapsuleWater.name=水入りカプセル
+item.for.waxCast.name=蝋の鋳型
+
+item.for.woodPulp.name=木材パルプ
+item.for.wrench.name=レンチ
+
+itemGroup.apiculture=養蜂
+itemGroup.arboriculture=林業
+itemGroup.forestry=Forestry
+itemGroup.lepidopterology=鱗翅類学
+
+tile.for.core.name=分析器 / 研究机
+tile.for.core.0.name=分析器
+tile.for.core.1.name=研究机
+
+tile.for.engine.name=エンジン
+tile.for.engine.0.name=電気エンジン
+tile.for.engine.1.name=泥炭エンジン
+tile.for.engine.2.name=バイオガスエンジン
+tile.for.engine.3.name=バイオ発電機
+tile.for.engine.4.name=クロックワークエンジン
+
+tile.for.factory.name=機械
+tile.for.factory.0.name=瓶詰め機
+tile.for.factory.1.name=工作機
+tile.for.factory.2.name=遠心分離機
+tile.for.factory.3.name=発酵機
+tile.for.factory.4.name=加湿器
+tile.for.factory.5.name=圧搾機
+tile.for.factory.6.name=蒸留機
+tile.for.factory.7.name=降雨機
+tile.for.factory2.name=機械
+tile.for.factory2.0.name=電子管製造機
+tile.for.factory2.1.name=雨水タンク
+tile.for.factory2.2.name=ワークテーブル
+
+tile.for.mail.name=郵便箱
+tile.for.mail.0.name=郵便箱
+tile.for.mail.1.name=トレードステーション
+tile.for.mail.2.name=切手回収箱
+
+tile.for.resources.name=鉱石
+tile.for.resources.0.name=リン灰石鉱石
+tile.for.resources.1.name=銅鉱石
+tile.for.resources.2.name=スズ鉱石
+
+tile.for.resourceStorage.name=ブロック
+tile.for.resourceStorage.0.name=リン灰石ブロック
+tile.for.resourceStorage.1.name=銅ブロック
+tile.for.resourceStorage.2.name=スズブロック
+tile.for.resourceStorage.3.name=青銅ブロック
+
+tile.for.soil.name=土壌
+tile.for.soil.0.name=腐植土
+tile.for.soil.1.name=沼の土
+tile.for.soil.2.name=泥炭
+
+tile.for.stained.0.name=白色のステンドグラス
+tile.for.stained.1.name=橙色のステンドグラス
+tile.for.stained.2.name=赤紫色のステンドグラス
+tile.for.stained.3.name=空色のステンドグラス
+tile.for.stained.4.name=黄色のステンドグラス
+tile.for.stained.5.name=黄緑色のステンドグラス
+tile.for.stained.6.name=桃色のステンドグラス
+tile.for.stained.7.name=灰色のステンドグラス
+tile.for.stained.8.name=薄灰色のステンドグラス
+tile.for.stained.9.name=水色のステンドグラス
+tile.for.stained.10.name=紫色のステンドグラス
+tile.for.stained.11.name=青色のステンドグラス
+tile.for.stained.12.name=茶色のステンドグラス
+tile.for.stained.13.name=緑色のステンドグラス
+tile.for.stained.14.name=赤色のステンドグラス
+tile.for.stained.15.name=黒色のステンドグラス
+
+neiintegration.chance=確率: %s
+neiintegration.chance.never=なし
+neiintegration.chance.lessThan1=<1%
+neiintegration.handler.forestry.shaped=Forestry 定形クラフト
+neiintegration.handler.forestry.shapeless=Forestry 不定形クラフト
+neiintegration.handler.forestry.fabricator.worth=価値:
+
+################
+# JUBILANCE
+################
+
+for.jubilance.climate=好みの気候が必要です
+for.jubilance.hermit=近くに他の生き物がいると生産しません
+for.jubilance.resource=土台として %s が必要です
+
+################
+# ERRORS
+################
+
+# BEES
+for.errors.isRaining.desc=雨天
+for.errors.isRaining.help=雨天耐性を持つ蜂しか雨の中では働けません。
+for.errors.noDrone.desc=雄なし
+for.errors.noDrone.help=交配には雄バチが必要です。
+for.errors.noFlower.desc=花なし
+for.errors.noFlower.help=蜂が適した花を見つけられません。蜂分析器で好みの花を確認してください。
+for.errors.noQueen.desc=女王なし
+for.errors.noQueen.help=巣に女王バチを住まわせるか、新女王バチと雄バチを入れてください。
+for.errors.noSky.desc=空が塞がれている
+for.errors.noSky.help=巣には真上からの直射日光が必要です。
+for.errors.notDay.desc=日中でない
+for.errors.notDay.help=蜂は昼間しか働けません。
+for.errors.notGloomy.desc=暗さ不足
+for.errors.notGloomy.help=蜂は暗い場所でしか働けません。
+for.errors.notLucid.desc=明るさ不足
+for.errors.notLucid.help=蜂は暗闇ではうまく飛ぶことができません。
+for.errors.notNight.desc=夜間でない
+for.errors.notNight.help=蜂は夜間しか働けません。
+for.errors.tooHot.desc=暑すぎる
+for.errors.tooHot.help=ここの暑さで蜂が溶けそうになっており働けません。適正環境探知機でより涼しい気候を探してください。
+for.errors.tooCold.desc=寒すぎる
+for.errors.tooCold.help=ここの凍える寒さをしのぐため蜂が身を寄せ合っています。適正環境探知機でより暖かい気候を探してください。
+for.errors.tooHumid.desc=湿度が高すぎる
+for.errors.tooHumid.help=ここの湿気で蜂の羽が重くなり飛べません。適正環境探知機でより乾燥した気候を探してください。
+for.errors.tooArid.desc=乾燥しすぎている
+for.errors.tooArid.help=ここの乾燥で蜂が干からびてしまい働けません。適正環境探知機でより湿潤な気候を探してください。
+
+# MACHINES
+for.errors.noPower.desc=動力なし
+for.errors.noPower.help=この装置が機能するにはエンジンからのRFエネルギーが必要です。
+for.errors.noRedstone.desc=レッドストーン信号が必要
+for.errors.noRedstone.help=この装置を起動するにはレッドストーン信号が必要です。
+for.errors.disabledRedstone.desc=レッドストーン信号で停止中
+for.errors.disabledRedstone.help=この装置はレッドストーン信号によって停止しています。
+for.errors.noRecipe.desc=レシピなし
+for.errors.noRecipe.help=供給された資源に一致するレシピが見つかりませんでした。
+for.errors.noResource.desc=資源不足
+for.errors.noResource.help=動作にはさらに資源を供給する必要があります。
+for.errors.noResourceInventory.desc=インベントリの資源不足
+for.errors.noResourceInventory.help=このレシピのクラフトを開始するには、装置のインベントリに資源を入れる必要があります。
+for.errors.noResourceLiquid.desc=液体資源不足
+for.errors.noResourceLiquid.help=動作にはさらに液体資源を供給する必要があります。
+for.errors.noSpace.desc=アイテム置き場不足
+for.errors.noSpace.help=装置のインベントリを空けてください。
+for.errors.noSpaceTank.desc=タンク容量不足
+for.errors.noSpaceTank.help=装置の液体タンクを空けてください。
+for.errors.notDark.desc=暗さ不足
+for.errors.notDark.help=動作にはより低い光レベルが必要です。
+
+# RAIN TANK
+for.errors.notRaining.desc=雨なし
+for.errors.notRaining.help=雨の降っている時しか動作しません。
+for.errors.noRainBiome.desc=雨が降らない
+for.errors.noRainBiome.help=この場所では雨が降りません。
+for.errors.noSkyRainTank.desc=空が塞がれている
+for.errors.noSkyRainTank.help=雨水を集められるよう、この装置の上方の空間を空けてください。
+
+# ALYZERS
+for.errors.noHoney.desc=蜂蜜が必要
+for.errors.noHoney.help=この装置を動かすには蜂蜜の雫か甘露の雫が必要です。
+for.errors.noSpecimen.desc=分析対象なし
+for.errors.noSpecimen.help=分析するための標本を入れてください。
+
+# ENGINES
+for.errors.forcedCooldown.desc=強制冷却
+for.errors.forcedCooldown.help=エンジンが過熱したため、再起動する前に冷却する必要があります。
+for.errors.noEnergyNet.desc=電気なし
+for.errors.noEnergyNet.help=この世界には電気という概念が存在しません。(IndustrialCraft²をインストールしてください。)
+for.errors.noFuel.desc=燃料なし
+for.errors.noFuel.help=このエンジンを動かすには燃料が必要です。燃料を補給してください。
+for.errors.noHeat.desc=加熱不足
+for.errors.noHeat.help=このエンジンを動かすには熱源が必要です。加熱用タンクを補充してください。
+
+# TRADE STATION
+for.errors.noStamps.desc=切手が必要
+for.errors.noStamps.help=トレードステーションには郵便料金を支払うための切手がもっと必要です。
+for.errors.noPaper.desc=紙が必要
+for.errors.noPaper.help=トレードステーションには手紙を送るための紙がもっと必要です。
+for.errors.noSupplies.desc=商品が必要
+for.errors.noSupplies.help=トレードステーションには発送する商品がもっと必要です。
+for.errors.noTrade.desc=取引未設定
+for.errors.noTrade.help=トレードステーションには発送するアイテムと受け取るアイテムの設定が必要です。
+
+# TRADE STATION NAMING
+for.errors.notAlphaNumeric.desc=無効な名前
+for.errors.notAlphaNumeric.help=トレードステーションの名前には英数字のみ使用できます。
+for.errors.notUnique.desc=名前が重複
+for.errors.notUnique.help=トレードステーションの名前は一意である必要があり、この名前はすでに使用されています。
+
+# LETTERS
+for.errors.noRecipient.desc=受取人なし
+for.errors.noRecipient.help=手紙を送るには受取人を指定する必要があります。
+for.errors.notPostpaid.desc=切手が必要
+for.errors.notPostpaid.help=郵便サービスを利用するにはもっと切手を貼ってください。
+
+# CIRCUIT BOARDS
+for.errors.circuitMismatch.desc=レイアウト不一致
+for.errors.circuitMismatch.help=電子管の数が回路基板のサイズと一致していません。
+for.errors.noCircuitBoard.desc=基板なし
+for.errors.noCircuitBoard.help=選択した電子管をはんだ付けする回路基板を挿入してください。
+for.errors.noCircuitLayout.desc=レイアウトなし
+for.errors.noCircuitLayout.help=現在のゲーム設定では利用可能なレイアウトがありません。
+
+# FARMS
+for.errors.noFarmland.desc=農地なし
+for.errors.noFarmland.help=滑らかな砂岩、レンガ、または石レンガを敷くことで、農場が構築される土台を作れます。
+for.errors.noFertilizer.desc=化学肥料なし
+for.errors.noFertilizer.help=農場の稼働には化学肥料が必要です。堆肥では機能しません。
+for.errors.noLiquid.desc=水なし
+for.errors.noLiquid.help=降水量・温度・湿度に応じて、農場には様々な量の水を供給する必要があります。
+
+# DEPRECATED
+for.errors.invalidBiome.desc=不適切な環境
+for.errors.invalidBiome.help=このバイオームでは装置や住民が活動できません。
+for.errors.noDisposal.desc=廃棄物詰まり
+for.errors.noDisposal.help=廃棄物を排出するための十分なスペースがありません。
+for.errors.unknown.desc=不明なエラー
+for.errors.unknown.help=おめでとう、あなたはバグを発見しました。
+for.errors.wrongStacksize.desc=アイテムが多すぎる
+for.errors.wrongStacksize.help=ここでは1個ずつのアイテムしか使用できません。
 
 ####################
 # APICULTURE
 ####################
 
-apiculture.effect.aggressive=Aggress.
-apiculture.effect.beatific=Beatific
-apiculture.effect.creeper=Creeper
-apiculture.effect.exploration=Explorer
-apiculture.effect.glacial=Freezing
-apiculture.effect.heroic=Heroic
-apiculture.effect.ignition=Flammable
-apiculture.effect.misasmic=Poison
-apiculture.effect.misanthrope=Ends
-apiculture.effect.radioactive=Radioact.
-apiculture.effect.drunkard=Drunkard
-apiculture.effect.snowing=Snow
-apiculture.effect.resurrection=Resurrection
-apiculture.effect.reanimation=Reanimation
-apiculture.effect.repulsion=Repulsion
-bees.hybrid.adj.add=
-bees.hyphen.adj.add=
-bees.drone=Drone
-bees.drone.adj.add=
-bees.larvae=Larvae
-bees.larvae.adj.add=
-bees.princess=Princess
-bees.princess.adj.add=
-bees.queen=Queen
-bees.queen.adj.add=
-bees.stock.pristine=Pristine Stock
-bees.stock.ignoble=Ignoble Stock
-death.bee.end=%1$s was ended by an unfriendly sting.
-death.bee.end.player=%1$s was ended by an unfriendly sting while fighting %2$s.
-death.bee.radioactive=%1$s walked into Chernobyl without his helmet on.
-death.bee.radioactive.player=%1$s walked into Chernobyl without his helmet on. %2$s watched and cackled.
-death.bee.aggressive=%1$s encountered a swarm of bees. That had to sting.
-death.bee.aggressive.player=%1$s encountered a swarm of bees. %2$s stole his apiarist's suit.
-genus.bees.common=Common
-genus.bees.noble=Noble
-genus.bees.industrious=Industrious
-genus.bees.heroic=Heroic
-genus.bees.infernal=Infernal
-genus.bees.austere=Austere
-genus.bees.end=End
-genus.bees.vengeful=Vengeful
-genus.bees.tropical=Tropical
-genus.bees.frozen=Frozen
-genus.bees.reddened=Reddened
-genus.bees.festive=Festive
-genus.bees.agrarian=Agrarian
-genus.bees.boggy=Boggy
-genus.bees.monastic=Monastic
-bees.species.forest=Forest
-bees.species.meadows=Meadows
-bees.species.common=Common
-bees.species.cultivated=Cultivated
-bees.species.noble=Noble
-bees.species.majestic=Majestic
-bees.species.imperial=Imperial
-bees.species.diligent=Diligent
-bees.species.unweary=Unweary
-bees.species.industrious=Industrious
-bees.species.steadfast=Steadfast
-bees.species.valiant=Valiant
-bees.species.heroic=Heroic
-bees.species.sinister=Sinister
-bees.species.fiendish=Fiendish
-bees.species.demonic=Demonic
-bees.species.modest=Modest
-bees.species.frugal=Frugal
-bees.species.austere=Austere
-bees.species.tropical=Tropical
-bees.species.exotic=Exotic
-bees.species.edenic=Edenic
-bees.species.ender=Ender
-bees.species.wintry=Wintry
-bees.species.icy=Icy
-bees.species.glacial=Glacial
-bees.species.vindictive=Vindictive
-bees.species.vengeful=Vengeful
-bees.species.avenging=Avenging
-bees.species.darkened=Darkened
-bees.species.reddened=Reddened
-bees.species.omega=Omega
-bees.species.leporine=Leporine
-bees.species.tricky=Tricky
-bees.species.rural=Rural
-bees.species.marshy=Marshy
-bees.species.merry=Merry
-bees.species.tipsy=Tipsy
-bees.species.monastic=Monastic
-bees.species.secluded=Secluded
-bees.species.hermitic=Hermitic
-bees.species.spectral=Spectral
-bees.species.phantasmal=Phantasmal
-beemode.easy.desc=Simplifies beebreeding by drastically increasing mutation rate and removing the chance for genetic fatigue.
-beemode.normal.desc=Recommended mode for the normal player.
-beemode.hard.desc=Reducing mutation rate slightly while increasing lifespan of individual queens by 50 %.
-beemode.hardcore.desc=Halves mutation rate, increases lifespan of individual queens by 500 % and reduces fertility by 20 %.
-beemode.insane.desc=Cuts mutation rate to 20 %, increases lifespan tenfold and reduces fertility by 40 %.
-description.speciesForest=One of the most common pests in forests; Mostly docile.|Beekeeping 101
-description.speciesMeadows=Infests mostly plains in temperate climates; Mostly docile.|Beekeeping 101
-description.speciesCommon=Considered the beginner apiarist's badge of participation.|Beekeeping 101
-description.speciesCultivated=Fast working bee; Thinks anything but opera is beneath it.|Beekeeping 101
-description.speciesNoble="There is no more noble occupation in the world than to breed another bee."|Binnie, Apiarist
-description.speciesMajestic="Off with their heads!"|Queen of Hearts
-description.speciesImperial=Highly sought after bee; Specialises in the production of precious royal jelly.|Beekeeping 101
-description.speciesDiligent=Mostly noted as a stepping stone for the industrious line of bees.|Beekeeping 101
-description.speciesUnweary=Unweary. Then they die.|Beekeeping 101
-description.speciesIndustrious=Highly sought after bee; Specialises in the production of exquisite pollen.|Beekeeping 101
-description.speciesSteadfast=Considered extinct until some were found by adventurers in a deep dungeon.|Apiarist's Grimoire
-description.speciesValiant=A rare subspecies rarely seen cohabiting in mundane hives.|Apiarist's Grimoire
-description.speciesHeroic=Elaborate legends have surrounded this species. Will defend its hive to its death against any hostiles.|Apiarist's Grimoire
-description.speciesSinister=Not many bee species are able to survive in the nether. And even those are severly affected by their hellish environment.|Beekeeping 101
-description.speciesFiendish=Experienced nether apiarist's have been reporting severe attacks by their bees. Caution is advised.|Beekeeping 101
-description.speciesDemonic=Born in the fires of the nether and being a descendant of generations of nether bees has caused this species to turn into a true demon.|Beekeeping 101
-description.speciesModest=Hot and arid climates have forced this species to adapt to a degree which will not allow it to survive in significantly friendlier climates.|Beekeeping 101
-description.speciesFrugal=Generations of bees baked in the sun to produce this species.|Beekeeping 101
-description.speciesAustere=Dangerous and volatile; Beekeepers are advised to stay in full suit whenever near.|Beekeeping 101
-description.speciesTropical="My travels along the jungle river allowed me to catch many of these poisonous specimen. Unfortunately I had lost my only austere branch to crocodiles a while back."|Beekeeping 101
-description.speciesExotic="The fever shook me and my apiarist's suit was drenched with cold sweat, but with trembling hands I finally managed to pull one of these from my apiary."|Beekeeping 101
-description.speciesEdenic="I furiously scribbled in my notebook, drawing sketches of the images I felt seeping into my brain while I was watching the insects perform their strange little dance."|Beekeeping 101
-description.speciesWintry=Common, but winter-hardened bee tribe; Cultivation in warmer climates is a challenge.|Beekeeping 101
-description.speciesIcy=Temperatures inside hives inhabited by this species will drop until ice shards form.|Beekeeping 101
-description.speciesGlacial="Winter is coming!"|E. Stark, beekeeper
-description.speciesVindictive="It ate my face! It ate my face!"|K.M.
-description.speciesVengeful="Veni, vidi, vici!"|Apinus Julius Caesar
-description.speciesAvenging="The walls of my house began to crumble and I heard the roof creaking over my head, but I cared not! I felt the stabs of a thousand little insects on my glove as I grabbed the new queen."|Anonymous
-description.speciesDarkened=Attracted by the power of alchemically bound matter, this species was a powerful source of energy.|Beekeeper's Lexicon
-description.speciesReddened=Requiring massive amounts of alchemically bound matter, these little fellows could flood a world in energy.|Beekeeper's Lexicon
-description.speciesOmega="I am Alpha and Omega, the beginning and the end, the first and the last."|Pahimar, beekeeper
-description.speciesLeporine="I swear! It was tiny, had wings and I definitely saw fluffy little rabbit ears! ... No! I am not drunk!"|"Sir" Sengir, madman
-description.speciesMerry="Hohoho!"|Merry bee
-description.speciesTipsy="Dance my pretties! Dance!"|Tipsy Witch of the East
-description.speciesTricky="Trick or Tricky Treat!"|Tricky Bee
-description.speciesRural="Rain in May promises much hay."|M. Ages, Rural Beekeeper
-description.speciesMarshy="Seriously? Mushrooms? Get out of here!"|Beekeeping 101
-description.speciesMonastic="I remained austere and said to him: 'Not only a princess, but also a whole pile of emeralds for a measly drone? That's extortion!'|Beekeeping 101
-description.speciesSecluded="Crossbreeding with the desert kind was a mistake. My bees withdrew more and more from the outside world."|Beekeeping 101
-description.speciesHermitic="My dear colleague! I noticed the bees you sent me refuse to wash and are growing full beards. Care to explain?"|Binnie, Apiarist
-description.speciesEnded="I found one of these seemingly hermitical insects in a villager's apiary. It was torpid, obviously ripped from its world and longing for a fragment from it."|Beekeeping 101
-description.speciesSpectral="I was unsure whether it was alive as it lay there in the palm of my hand, glimmering and pulsating, oozing a coldness I never felt before. Then I heard the pile of bones behind me rattle..."|Beekeeping 101
-description.speciesPhantasmal="Whatever you do, do not, I repeat, DO NOT drop the dragon e..."|"Sir" Sengir, Last Words
-tile.alveary.0=Alveary
-tile.alveary.2=Swarmer
-tile.alveary.3=Alveary Fan
-tile.alveary.4=Alveary Heater
-tile.alveary.5=Alveary Hygroregulator
-tile.alveary.6=Alveary Stabiliser
-tile.alveary.7=Alveary Sieve
-tile.beehives.1=Forest Hive
-tile.beehives.2=Meadows Hive
-tile.beehives.3=Modest Hive
-tile.beehives.4=Tropical Hive
-tile.beehives.5=Ender Hive
-tile.beehives.6=Wintry Hive
-tile.beehives.7=Marshy Hive
-tile.candle.stump=Unlit Candle
-tile.candle.dyed.stump=Unlit Dyed Candle
-tile.candle.lit=Lit Candle
-tile.candle.dyed.lit=Lit Dyed Candle
-tile.stump.0=Candle Stump
+item.for.beeLarvaeGE.name=幼虫
+
+entity.Villager.apiarist=養蜂家
+
+death.bee.aggressive.player=%1$sは蜂の大群に襲われた。%2$sが養蜂用防護服を盗んでいたのだ。
+death.bee.aggressive=%1$sは蜂の大群に襲われた。さぞ痛かったことだろう。
+death.bee.end.player=%1$sは%2$sとの戦いの中、不親切な一刺しで命を絶たれた。
+death.bee.end=%1$sは不親切な一刺しで命を絶たれた。
+death.bee.radioactive.player=%1$sはヘルメットも被らずチェルノブイリに踏み入った。%2$sはそれを見て高笑いしていた。
+death.bee.radioactive=%1$sはヘルメットも被らずチェルノブイリに踏み入った。
+death.bee.heroic.player=%1$sは英雄的な蜂たちに討ち取られた！%2$sは蜂たちに一生頭が上がらないだろう。
+death.bee.heroic=%1$sは英雄的な蜂たちに討ち取られた！
+
+forestry.allele.effect.aggressive=攻撃性
+forestry.allele.effect.beatific=祝福性
+forestry.allele.effect.creeper=爆発性
+forestry.allele.effect.drunkard=酩酊
+forestry.allele.effect.exploration=探求性
+forestry.allele.effect.glacial=氷結性
+forestry.allele.effect.fertile=豊穣
+forestry.allele.effect.festiveEaster=祝祭
+forestry.allele.effect.heroic=英雄性
+forestry.allele.effect.ignition=炎上性
+forestry.allele.effect.misanthrope=嫌人性
+forestry.allele.effect.miasmic=毒性
+forestry.allele.effect.mycophilic=好菌性
+forestry.allele.effect.none=なし
+forestry.allele.effect.radioactive=放射性
+forestry.allele.effect.reanimation=蘇生
+forestry.allele.effect.repulsion=反発
+forestry.allele.effect.resurrection=復活
+forestry.allele.effect.snowing=降雪
+
+for.beemode.easy.desc=突然変異が起こる確率を大幅に上げて品種改良をやりやすくし、遺伝子疲弊を無効化します。
+for.beemode.hard.desc=突然変異率を少し下げ、女王バチの寿命を50%%長くします。
+for.beemode.hardcore.desc=突然変異率を半減させ、女王バチの寿命を500%%増加、繁殖力を20%%減少させます。
+for.beemode.insane.desc=突然変異率を20%%に引き下げ、寿命を10倍にし、繁殖力を40%%減少させます。
+for.beemode.normal.desc=一般的なプレイヤーに推奨される難易度です。
+
+for.bees.grammar.drone.type=雄バチ
+for.bees.grammar.drone=%SPECIES %TYPE
+for.bees.grammar.larvae.type=幼虫
+for.bees.grammar.larvae=%SPECIES %TYPE
+for.bees.grammar.princess.type=新女王バチ
+for.bees.grammar.princess=%SPECIES %TYPE
+for.bees.grammar.queen.type=女王バチ
+for.bees.grammar.queen=%SPECIES %TYPE
+
+for.bees.hybrid=%PRIMARY-%SECONDARY 交雑種
+
+for.bees.species.austere=Austere
+for.bees.species.avenging=Avenging
+for.bees.species.boggy=Boggy
+for.bees.species.common=Common
+for.bees.species.cultivated=Cultivated
+for.bees.species.darkened=Darkened
+for.bees.species.demonic=Demonic
+for.bees.species.diligent=Diligent
+for.bees.species.edenic=Edenic
+for.bees.species.ended=Ender
+for.bees.species.exotic=Exotic
+for.bees.species.fiendish=Fiendish
+for.bees.species.forest=Forest
+for.bees.species.frugal=Frugal
+for.bees.species.glacial=Glacial
+for.bees.species.hermitic=Hermitic
+for.bees.species.heroic=Heroic
+for.bees.species.icy=Icy
+for.bees.species.imperial=Imperial
+for.bees.species.industrious=Industrious
+for.bees.species.leporine=Leporine
+for.bees.species.majestic=Majestic
+for.bees.species.marshy=Marshy
+for.bees.species.meadows=Meadows
+for.bees.species.merry=Merry
+for.bees.species.miry=Miry
+for.bees.species.modest=Modest
+for.bees.species.monastic=Monastic
+for.bees.species.noble=Noble
+for.bees.species.omega=Omega
+for.bees.species.phantasmal=Phantasmal
+for.bees.species.reddened=Reddened
+for.bees.species.rural=Rural
+for.bees.species.farmerly=Farmerly
+for.bees.species.agrarian=Agrarian
+for.bees.species.secluded=Secluded
+for.bees.species.sinister=Sinister
+for.bees.species.spectral=Spectral
+for.bees.species.steadfast=Steadfast
+for.bees.species.tipsy=Tipsy
+for.bees.species.tricky=Tricky
+for.bees.species.tropical=Tropical
+for.bees.species.unweary=Unweary
+for.bees.species.valiant=Valiant
+for.bees.species.vengeful=Vengeful
+for.bees.species.vindictive=Vindictive
+for.bees.species.wintry=Wintry
+
+for.bees.stock.ignoble=不純系統
+for.bees.stock.pristine=純粋系統
+
+for.chat.command.forestry.bee.desc=- %s : 養蜂コマンド
+for.chat.command.forestry.bee.help=養蜂に関するコマンドです。
+for.chat.command.forestry.bee.format=書式: /%s <sub-command>
+
+for.chat.command.forestry.bee.give.desc=- %s : 蜂を付与
+for.chat.command.forestry.bee.give.help=プレイヤーに雄バチ、新女王バチ、女王バチ、または幼虫を与えます。
+for.chat.command.forestry.bee.give.format=書式: /%s <species-name> <bee-type> [<player-name>]
+for.chat.command.forestry.bee.give.available=指定可能な蜂の種類: %s
+for.chat.command.forestry.bee.give.given=%1$s に %2$s %3$s を与えました。
+
+for.chat.command.forestry.bee.mode.desc=- %s : 養蜂モードコマンド
+for.chat.command.forestry.bee.mode.help=養蜂モードに関するコマンドです。
+for.chat.command.forestry.bee.mode.format=書式: /%s <sub-command>
+
+for.chat.command.forestry.bee.mode.info.desc=- %s : 養蜂モード情報
+for.chat.command.forestry.bee.mode.info.help=現在および利用可能な養蜂モードについての情報です。
+for.chat.command.forestry.bee.mode.info.format=書式: /%s <mode-name>
+
+for.chat.command.forestry.bee.mode.set.desc=- %s : 養蜂モード設定
+for.chat.command.forestry.bee.mode.set.help=ワールドの養蜂モードを設定します。
+for.chat.command.forestry.bee.mode.set.format=書式: /%s [<world-#>] <mode-name>
+
+for.chat.command.forestry.bee.save.desc=- %s : 養蜂統計を保存
+for.chat.command.forestry.bee.save.help=養蜂の統計データをファイルに保存します。
+for.chat.command.forestry.bee.save.format=書式: /%s [<player-name>]
+for.chat.command.forestry.bee.save.stats=%s の %s における養蜂統計:
+
+for.chat.command.forestry.mode.info.error='%s' という名前のモードは利用できません。
+for.chat.command.forestry.mode.info.current=現在: %1$s (#%2$s)
+for.chat.command.forestry.mode.info.available=利用可能なモード: %s
+
+for.chat.command.forestry.mode.set.success=モードを %s に設定しました。
+for.chat.command.forestry.mode.set.error='%s' という名前のモードは利用できません。
+
+for.chat.command.forestry.stats.save.error1=ログファイルを作成できませんでした。統計の保存に失敗しました。
+for.chat.command.forestry.stats.save.error2=ログファイルに書き込めません。統計の保存に失敗しました。
+for.chat.command.forestry.stats.save.error3=書き込み処理で例外が発生しました。統計の保存に失敗しました。
+for.chat.command.forestry.stats.save.error4=統計データが見つかりません。
+for.chat.command.forestry.stats.save.saved=プレイヤー %s の統計データを保存しました。
+for.chat.command.forestry.stats.save.key.discovered=発見済み
+for.chat.command.forestry.stats.save.key.discovered.symbol=X
+for.chat.command.forestry.stats.save.key.blacklisted=ブラックリスト登録済み
+for.chat.command.forestry.stats.save.key.blacklisted.symbol=BL
+for.chat.command.forestry.stats.save.key.notCounted=総種数にカウントされません
+for.chat.command.forestry.stats.save.key.notCounted.symbol=NC
+for.chat.command.forestry.stats.save.mode=モード: %s
+
+for.description.speciesAgrarian=「あっちの代用品ほど臭くはないな。ちゃんと仕事もこなしてくれるし、いいだろう？」|Myrathi、抜け目ない養蜂家
+for.description.speciesAustere=危険で不安定。近づく際は常に養蜂用防護服をフル装備することが推奨される。|養蜂入門
+for.description.speciesAvenging=「家の壁が崩れ始め、頭上で屋根がきしむ音が聞こえたが、そんなことは構わなかった！新しい女王バチを掴み取った瞬間、手袋越しに幾千もの小さな針の痛みを感じたのだ。」|匿名
+for.description.speciesBoggy=「こいつに刺された牛を一度見たことがあるんだ。数秒後には体中からキノコが生え始めてな！……写真？いや、撮らなかったよ。」|"Sir" Sengir、狂人
+for.description.speciesCommon=初心者養蜂家の登竜門とされる種。|養蜂入門
+for.description.speciesCultivated=働き者で素早い蜂。オペラ以外は低俗だと思っているらしい。|養蜂入門
+for.description.speciesDarkened=錬金術で結びつけられた物質の力に惹きつけられるこの種は、かつて強大なエネルギー源であった。|養蜂事典
+for.description.speciesDemonic=ネザーの炎の中で生まれ、幾世代にもわたるネザー蜂の血を引いた結果、この種は真の悪魔へと変貌した。|養蜂入門
+for.description.speciesDiligent=主にIndustrious系統の蜂を目指す際の足掛かりとして知られている。|養蜂入門
+for.description.speciesEdenic=「この虫たちが奇妙な小さなダンスを踊るのを眺めながら、私は頭の中に流れ込んでくる情景をスケッチしようとノートに必死でペンを走らせた。」|養蜂入門
+for.description.speciesEnded=「村人の養蜂箱で、この世捨て人のような虫を見つけた。ひどくぐったりしており、明らかに本来の世界から引き離されて、その欠片を恋しがっているようだった。」|養蜂入門
+for.description.speciesExotic=「高熱に震え、養蜂用防護服は冷や汗でびっしょりだったが、震える手でついに養蜂箱からこいつを1匹取り出すことができた。」|養蜂入門
+for.description.speciesFarmerly=国々の穀倉地帯である広大な草原でよく見かける。|養蜂入門
+for.description.speciesFiendish=熟練のネザー養蜂家たちから、飼育する蜂による激しい攻撃が報告されている。細心の注意が必要。|養蜂入門
+for.description.speciesForest=森で最もよく見かける虫の一つ。おおむね温厚。|養蜂入門
+for.description.speciesFrugal=幾世代にもわたり太陽に焼かれ続けた結果、この種が生まれた。|養蜂入門
+for.description.speciesGlacial=「冬来たる！」|E. Stark、養蜂家
+for.description.speciesHermitic=「親愛なる同僚へ！君が送ってくれた蜂だが、体を洗おうともせず、立派な髭を伸ばし始めているぞ。どういうことか説明してもらえるかな？」|Binnie、養蜂家
+for.description.speciesHeroic=この種には壮大な伝説が語り継がれている。いかなる敵からも命を懸けて巣を守り抜く。|養蜂家の魔導書
+for.description.speciesIcy=この種が棲みついた巣の内部は、氷片が形成されるほど温度が低下する。|養蜂入門
+for.description.speciesImperial=非常に人気の高い蜂。貴重なローヤルゼリーの生産に特化している。|養蜂入門
+for.description.speciesIndustrious=非常に人気の高い蜂。極上の花粉の生産に特化している。|養蜂入門
+for.description.speciesLeporine=「本当なんだって！小さくて、羽があって、ふわふわの小さなウサギの耳が間違いなく見えたんだ！……違う！酔ってなんかいないぞ！」|"Sir" Sengir、狂人
+for.description.speciesMajestic=「首をはねろ！」|ハートの女王
+for.description.speciesMarshy=「本気かよ？キノコだって？冗談はよしてくれ！」|養蜂入門
+for.description.speciesMeadows=主に温暖な気候の平原に生息する。おおむね温厚。|養蜂入門
+for.description.speciesMerry=「ほっほっほ！」|陽気な蜂
+for.description.speciesMiry=「そもそも蜂ってどうやってキノコに受粉させるんだ？」|Mezz、見習い養蜂家
+for.description.speciesModest=高温で乾燥した気候への過度な適応により、はるかに穏やかな気候では生きられなくなってしまった種。|養蜂入門
+for.description.speciesMonastic=「私は厳格な態度を崩さず奴に言ってやった。『新女王バチだけでなく、ちっぽけな雄バチ1匹に山ほどのエメラルドを要求するとは、まるでぼったくりじゃないか！』」|養蜂入門
+for.description.speciesNoble=「この世に新たな蜂を交配させることほど高貴な仕事はない。」|Binnie、養蜂家
+for.description.speciesOmega=「私はアルファであり、オメガである。初めであり、終わりであり、最初であり、最後である。」|Pahimar、養蜂家
+for.description.speciesPhantasmal=「何をするにしても、いいか、繰り返すぞ、ドラゴンエッグだけは絶対に落とすな……！」|"Sir" Sengir、遺言
+for.description.speciesReddened=膨大な量の錬金術的物質を必要とするこの小さな仲間たちは、世界をエネルギーで満たす力を秘めている。|養蜂事典
+for.description.speciesRural=「五月の雨は豊作の干し草を約束する。」|M. Ages、田舎の養蜂家
+for.description.speciesSecluded=「砂漠種と交配させたのは間違いだった。うちの蜂たちはどんどん外界から引きこもるようになってしまった。」|養蜂入門
+for.description.speciesSinister=ネザーで生き延びられる蜂はそう多くない。生き延びた種でさえ、地獄のような環境の深刻な影響を受けている。|養蜂入門
+for.description.speciesSpectral=「手のひらの上で微かに光り、脈打ち、これまでに感じたことのない冷気を放つそれが生きているのかさえ分からなかった。そのとき、背後の骨の山がカタカタと鳴り始めたのだ……」|養蜂入門
+for.description.speciesSteadfast=深いダンジョンで冒険者たちに発見されるまで、絶滅したと考えられていた。|養蜂家の魔導書
+for.description.speciesTipsy=「踊りなさい、可愛い子たち！踊るのよ！」|東のほろ酔い魔女
+for.description.speciesTricky=「トリック・オア・トリッキー・トリート！」|いたずら蜂
+for.description.speciesTropical=「ジャングルの川沿いを旅する中で、この有毒な標本を数多く捕獲できた。あいにく少し前に唯一のAustere系統をワニに奪われてしまったのだが。」|養蜂入門
+for.description.speciesUnweary=疲れを知らず働く。そして力尽きる。|養蜂入門
+for.description.speciesValiant=ありふれた巣箱に同居しているのは滅多に見られない希少な亜種。|養蜂家の魔導書
+for.description.speciesVengeful=「来た、見た、勝った！」|Apinus Julius Caesar
+for.description.speciesVindictive=「顔を食われた！顔を食われたぞ！」|K.M.
+for.description.speciesWintry=一般的だが冬に強い蜂の部族。温暖な気候での飼育は至難の業。|養蜂入門
+
+for.genus.bees.agrarian=Agrarian
+for.genus.bees.austere=Austere
+for.genus.bees.boggy=Boggy
+for.genus.bees.common=Common
+for.genus.bees.end=End
+for.genus.bees.festive=Festive
+for.genus.bees.frozen=Frozen
+for.genus.bees.heroic=Heroic
+for.genus.bees.industrious=Industrious
+for.genus.bees.infernal=Infernal
+for.genus.bees.monastic=Monastic
+for.genus.bees.noble=Noble
+for.genus.bees.reddened=Reddened
+for.genus.bees.tropical=Tropical
+for.genus.bees.vengeful=Vengeful
+
+item.for.beePrincessGE.name=新女王バチ
+item.for.beeQueenGE.name=女王バチ
+item.for.beeDroneGE.name=雄バチ
+
+tile.for.alveary.name=巣箱パーツ
+tile.for.alveary.0.name=巣箱
+tile.for.alveary.1.name=巣箱の入口
+tile.for.alveary.2.name=分蜂器
+tile.for.alveary.3.name=巣箱の冷房機
+tile.for.alveary.4.name=巣箱の暖房機
+tile.for.alveary.5.name=巣箱の湿度調整機
+tile.for.alveary.6.name=巣箱の安定化装置
+tile.for.alveary.7.name=巣箱の花粉ふるい
+
 tile.for.apiculture.name=養蜂箱
 tile.for.apiculture.0.name=養蜂箱
 tile.for.apicultureChest.name=養蜂家のチェスト
 tile.for.apicultureChest.0.name=養蜂家のチェスト
 tile.for.apiculture.2.name=ビーハウス
-item.for.beeQueenGE.name=Unknown Queen
+
+tile.for.beehives.name=蜂の巣
+tile.for.beehives.1.name=森の蜂の巣
+tile.for.beehives.2.name=草原の蜂の巣
+tile.for.beehives.3.name=砂漠の蜂の巣
+tile.for.beehives.4.name=ジャングルの蜂の巣
+tile.for.beehives.5.name=エンドの蜂の巣
+tile.for.beehives.6.name=雪の蜂の巣
+tile.for.beehives.7.name=沼地の蜂の巣
+tile.for.beehives.8.name=分蜂の蜂の巣
+
+tile.for.candle.name=ロウソク
+tile.for.candle.dyed.lit.name=火のついた染色ロウソク
+tile.for.candle.dyed.stump.name=火の消えた染色ロウソク
+tile.for.candle.lit.name=火のついたロウソク
+tile.for.candle.stump.name=火の消えたロウソク
+
+tile.for.stump.name=ロウソクの芯
+tile.for.stump.0.name=ロウソクの芯
+
+####################
+# MULTIBLOCK
+####################
+
+for.multiblock.error.notConnected=マルチブロックがコントローラに接続されていません。ラグまたはバグの可能性があります。問題が解決しない場合は、ブロックを一度壊して置き直してください。
+for.multiblock.error.invalid.interior=%d, %d, %d - (%s) このブロックは装置の内部には使用できません。
+for.multiblock.error.invalid.part=%d, %d, %d にあるマルチブロックパーツは %s 型の装置と互換性がありません。
+for.multiblock.error.small=マルチブロックが小さすぎます。最小サイズは X:%d、Y:%d、Z:%d です。
+for.multiblock.error.large.x=マルチブロックが大きすぎます。X方向の最大サイズは %d ブロックです。
+for.multiblock.error.large.y=マルチブロックが大きすぎます。Y方向の最大サイズは %d ブロックです。
+for.multiblock.error.large.z=マルチブロックが大きすぎます。Z方向の最大サイズは %d ブロックです。
+for.multiblock.error.small.x=マルチブロックが小さすぎます。X方向は最小 %d ブロック必要です。
+for.multiblock.error.small.y=マルチブロックが小さすぎます。Y方向は最小 %d ブロック必要です。
+for.multiblock.error.small.z=マルチブロックが小さすぎます。Z方向は最小 %d ブロック必要です。
+
+for.multiblock.alveary.error.needSlabs=巣箱の上部には木材ハーフブロックを置く必要があります。
+for.multiblock.alveary.error.needSpace=巣箱の上部周囲には、蜂が出入りするための空間が必要です。
+for.multiblock.alveary.error.needPlainOnTop=巣箱の最上段には通常の巣箱ブロックを使用する必要があります。
+for.multiblock.alveary.error.needPlainInterior=巣箱の内部には通常の巣箱ブロックを使用する必要があります。
+
+for.multiblock.farm.error.needPlainBand=農場の3段目には通常のファームブロックを使用する必要があります。
+for.multiblock.farm.error.needPlainInterior=農場の内部には通常のファームブロックを使用する必要があります。
+for.multiblock.farm.error.needGearbox=農場が動力を受け取って稼働するにはファームギアボックスが必要です。
 
 ####################
 # ARBORICULTURE
 ####################
 
-gui.maturity=Matures
-gui.treealyzer=Treealyzer
-gui.treealyzer.help=Supply sapling and provide honey or honeydew as catalyst.
-gui.saplings=Saplings
-gui.yield=Yield
-gui.sappiness=Sappiness
-gui.height=Height
-gui.fruits=Fruits
-gui.supports=Supports
-gui.family=Family
-gui.girth=Girth
-gui.native=Soil
-gui.tolerated=Tolerates
-gui.growth=Growth
-description.treeOak=Common tree species whose apple-bearing properties are the subject of much song and dance.|Codex Lignum
-description.treeBirch=Widespread birch tree, which on average is of smaller height.|Codex Lignum
-description.treeLime=Tall, deciduous tree. It has been reclassified recently as being in the Malvaceae family.|Codex Lignum
-description.treeWalnut=Tall, deciduous tree with large trunk. Naturally occuring walnut trees carry fruits which require some time to ripe.|Codex Lignum
-description.treeChestnut=Tall, deciduous tree with large trunk. Naturally occuring chestnut trees carry fruits which require some time to ripe.|Codex Lignum
-description.treeSipiri=Tall, evergreen trees with valuable timber. Wood and bark are pleasantly scented. Will only thrive in tropical climes.|Codex Lignum
-description.treeWillow=Large, deciduous tree. White willows are fast-growing. Have only been observed to occur in damp climates.|Codex Lignum
-description.treeCherry=Small tree. In its natural form it will bear cherries which will need to undergo a ripening period.|Codex Lignum
-family.pomes=Pomes
-family.prunes=Prunes
-family.nuts=Nuts
-family.jungle=Jungle
-fruits.apple=Apple
-fruits.cherry=Cherry
-fruits.chestnut=Chestnut
-fruits.walnut=Walnut
-fruits.cocoa=Cocoa
-fruits.none=None
-fruits.plum=Plum
-fruits.lemon=Lemon
-fruits.dates=Dates
-fruits.papaya=Papaya
-item.grafter=Grafter
-item.grafterProven=Proven Grafter
-tile.log=Wood
-tile.planks=Wood Planks
-tile.slab=Wood Slab
-tile.fences=Fence
+entity.Villager.arborist=樹医
+
+for.arboriculture.effect.none=なし
+
+for.chat.command.forestry.tree.desc=- %s : 林業コマンド
+for.chat.command.forestry.tree.help=樹木に関するコマンドです。
+for.chat.command.forestry.tree.format=書式: /%s <sub-command>
+
+for.chat.command.forestry.tree.spawnTree.desc=- %s : 樹木を生成
+for.chat.command.forestry.tree.spawnTree.help=プレイヤーの近くに樹木を1本生成します。
+for.chat.command.forestry.tree.spawnTree.format=書式: /%s <species-name> [<player-name>]
+
+for.chat.command.forestry.tree.spawnForest.desc=- %s : 森林を生成
+for.chat.command.forestry.tree.spawnForest.help=プレイヤーの近くに小さな森を生成します。
+for.chat.command.forestry.tree.spawnForest.format=書式: /%s <species-name> [<player-name>]
+
+for.chat.command.forestry.tree.mode.desc=- %s : 林業モードコマンド
+for.chat.command.forestry.tree.mode.help=林業モードに関するコマンドです。
+for.chat.command.forestry.tree.mode.format=書式: /%s <sub-command>
+
+for.chat.command.forestry.tree.mode.info.desc=- %s : 林業モード情報
+for.chat.command.forestry.tree.mode.info.help=現在および利用可能な林業モードについての情報です。
+for.chat.command.forestry.tree.mode.info.format=書式: /%s <mode-name>
+
+for.chat.command.forestry.tree.mode.set.desc=- %s : 林業モード設定
+for.chat.command.forestry.tree.mode.set.help=ワールドの林業モードを設定します。
+for.chat.command.forestry.tree.mode.set.format=書式: /%s [<world-#>] <mode-name>
+
+for.chat.command.forestry.tree.save.desc=- %s : 林業統計を保存
+for.chat.command.forestry.tree.save.help=林業の統計データをファイルに保存します。
+for.chat.command.forestry.tree.save.format=書式: /%s [<player-name>]
+
+for.chat.command.forestry.tree.save.stats=%s の %s における林業統計:
+
+for.description.treeBirch=広く分布するシラカバの木。平均的な樹高は低め。|樹木典
+for.description.treeCherry=小柄な木。自然の状態ではサクランボの実をつけ、熟成期間を経て収穫できる。|樹木典
+for.description.treeChestnut=太い幹を持つ背の高い落葉樹。自然に生えるクリの木は実をつけ、熟成にはしばらく時間がかかる。|樹木典
+for.description.treeLime=背の高い落葉樹。近年になってアオイ科へと再分類された。|樹木典
+for.description.treeOak=ありふれた樹種だが、リンゴの実をつける性質は多くの歌や踊りの題材となっている。|樹木典
+for.description.treeSipiri=貴重な木材が採れる背の高い常緑樹。木材も樹皮も心地よい香りを放つ。熱帯気候でしか育たない。|樹木典
+for.description.treeWalnut=太い幹を持つ背の高い落葉樹。自然に生えるクルミの木は実をつけ、熟成にはしばらく時間がかかる。|樹木典
+for.description.treeWillow=大きな落葉樹。シロヤナギは成長が早い。湿潤な気候でのみ生育が確認されている。|樹木典
+
+for.family.jungle=ジャングル類
+for.family.nuts=堅果類
+for.family.pomes=梨果類
+for.family.prunes=核果類
+
+for.fruits.apple=リンゴ
+for.fruits.cherry=サクランボ
+for.fruits.chestnut=クリ
+for.fruits.cocoa=カカオ
+for.fruits.dates=ナツメヤシ
+for.fruits.lemon=レモン
+for.fruits.none=なし
+for.fruits.papaya=パパイヤ
+for.fruits.plum=スモモ
+for.fruits.walnut=クルミ
+
+for.gui.family=系統
+for.gui.fireproof=耐火
+for.gui.fruits=果実
+for.gui.girth=幹の太さ
+for.gui.growth=成長条件
+for.gui.height=樹高
+for.gui.maturity=熟成速度
+for.gui.native=土壌
+for.gui.saplings=苗木数
+for.gui.sappiness=樹液量
+for.gui.supports=適応果実
+for.gui.tolerated=適応土壌
+for.gui.treealyzer.help=苗木を置き、触媒として蜂蜜か甘露を与えます。
+for.gui.treealyzer=樹木分析器
+for.gui.yield=収穫量
+
+for.growth.normal=光
+for.growth.tropical=熱帯
+
+for.trees.grammar.blossom.type=花
+for.trees.grammar.blossom=%SPECIESの%TYPE
+for.trees.grammar.germling.type=幼木
+for.trees.grammar.germling=%SPECIESの%TYPE
+for.trees.grammar.pollen.type=花粉
+for.trees.grammar.pollen=%SPECIESの%TYPE
+tile.for.saplingGE.name=苗木
+for.trees.grammar.sapling.type=苗木
+for.trees.grammar.sapling=%SPECIESの%TYPE
+tile.for.leaves.name=葉
+for.trees.grammar.leaves.type=葉
+for.trees.grammar.leaves=%SPECIESの%TYPE
+
+for.trees.hybrid=%PRIMARY-%SECONDARY 交雑種
+
+for.trees.species.acacia=アカシア
+for.trees.species.appleOak=アップルオーク
+for.trees.species.balsa=バルサ
+for.trees.species.blueMahoe=ブルーマホ
+for.trees.species.bullPine=ブルパイン
+for.trees.species.coastSequoia=コーストセコイア
+for.trees.species.commonWalnut=クルミ
+for.trees.species.darkOak=ダークオーク
+for.trees.species.datePalm=ナツメヤシ
+for.trees.species.desertAcacia=砂漠アカシア
+for.trees.species.giantSequoia=ジャイアントセコイア
+for.trees.species.grandidierBaobab=グランディディエバオバブ
+for.trees.species.hillCherry=ヤマザクラ
+for.trees.species.jungle=ジャングル
+for.trees.species.kapok=カポック
+for.trees.species.lemon=レモン
+for.trees.species.mundaneLarch=カラマツ
+for.trees.species.myrtleEbony=黒檀
+for.trees.species.papaya=パパイヤ
+for.trees.species.plum=スモモ
+for.trees.species.redSpruce=アカトウヒ
+for.trees.species.silverBirch=シラカバ
+for.trees.species.silverLime=シルバーライム
+for.trees.species.sipiri=シピリ
+for.trees.species.sugarMaple=サトウカエデ
+for.trees.species.sweetChestnut=クリ
+for.trees.species.teak=チーク
+for.trees.species.wenge=ウェンジ
+for.trees.species.whitePoplar=ホワイトポプラ
+for.trees.species.whiteWillow=シロヤナギ
+for.trees.species.yellowMeranti=イエローメランチ
+for.trees.species.ipe=イペ
+for.trees.species.padauk=パドゥーク
+for.trees.species.cocobolo=ココボロ
+for.trees.species.zebrawood=ゼブラウッド
+
+tile.for.fences.name=フェンス
+for.fences.grammar=%TYPEのフェンス
+tile.for.logs.name=原木
+tile.for.logsFireproof.name=原木 (耐火)
+for.log.grammar=%TYPEの原木
+tile.for.planks.name=木材
+tile.for.planksFireproof.name=木材 (耐火)
+for.planks.grammar=%TYPEの木材
+tile.for.slabs.name=木材ハーフブロック
+tile.for.slabsFireproof.name=木材ハーフブロック (耐火)
+tile.for.slabsDouble.name=木材ハーフブロック
+tile.for.slabsDoubleFireproof.name=木材ハーフブロック (耐火)
+for.slab.grammar=%TYPEの木材ハーフブロック
 tile.for.stairs.name=階段
-wood.0=Larch
-wood.1=Teak
-wood.2=Acacia
-wood.3=Lime
-wood.4=Chestnut
-wood.5=Wenge
-wood.6=Baobab
-wood.7=Sequoia
-wood.8=Kapok
-wood.9=Ebony
-wood.10=Mahogany
-wood.11=Balsa
-wood.12=Willow
-wood.13=Walnut
-wood.14=Greenheart
-wood.15=Cherry
-wood.16=Mahoe
-wood.17=Poplar
-wood.18=Palm
-wood.19=Papaya
-wood.20=Pine
-wood.21=Plum
-wood.22=Maple
-wood.23=Citrus
+tile.for.stairsFireproof.name=階段 (耐火)
+for.stairs.grammar=%TYPEの階段
+
+for.trees.woodType.larch=カラマツ
+for.trees.woodType.teak=チーク
+for.trees.woodType.acacia=砂漠アカシア
+for.trees.woodType.lime=ライム
+for.trees.woodType.chestnut=クリ
+for.trees.woodType.wenge=ウェンジ
+for.trees.woodType.baobab=バオバブ
+for.trees.woodType.sequoia=セコイア
+for.trees.woodType.kapok=カポック
+for.trees.woodType.ebony=黒檀
+for.trees.woodType.mahogany=マホガニー
+for.trees.woodType.balsa=バルサ
+for.trees.woodType.willow=ヤナギ
+for.trees.woodType.walnut=クルミ
+for.trees.woodType.greenheart=グリーンハート
+for.trees.woodType.cherry=サクラ
+for.trees.woodType.mahoe=マホ
+for.trees.woodType.poplar=ポプラ
+for.trees.woodType.palm=ヤシ
+for.trees.woodType.papaya=パパイヤ
+for.trees.woodType.pine=マツ
+for.trees.woodType.plum=スモモ
+for.trees.woodType.maple=カエデ
+for.trees.woodType.citrus=シトラス
+for.trees.woodType.giganteum=ジャイアントセコイア
+for.trees.woodType.ipe=イペ
+for.trees.woodType.padauk=パドゥーク
+for.trees.woodType.cocobolo=ココボロ
+for.trees.woodType.zebrawood=ゼブラウッド
+
+tile.for.fencesFireproof.name=フェンス (耐火)
+tile.for.fireproof=%s (耐火)
+
+item.for.grafter.name=接ぎ木ばさみ
+item.for.grafterProven.name=品質に定評のある接ぎ木ばさみ
+
 tile.for.arboriculture.name=樹医のチェスト
 tile.for.arboriculture.0.name=樹医のチェスト
+
+item.for.sapling.name=苗木
+tile.for.saplingGE.0.name=苗木
+tile.for.leaves.0.name=葉
+tile.for.pods.name=果実のさや
+tile.for.pods.0.name=果実のさや
 
 ####################
 # FARMING
 ####################
 
-circuit.managedArboreal=Arboretum
-circuit.managedPeat=Peat Bog
-circuit.managedCereal=Crop Farm
-circuit.managedVegetable=Vegetable Farm
-circuit.managedInfernal=Infernal Farm
-circuit.managedShroom=Shroom Farm
-circuit.manualOrchard=Orchard
-circuit.manualPeat=Peat Bog
-circuit.manualCereal=Crop Farm
-circuit.manualVegetable=Vegetable Farm
-circuit.manualSucculent=Succulent Farm
-circuit.manualPoales=Reed Farm
-circuit.manualRubber=Rubber Plantation
-circuit.manualGourd=Gourd Farm
-circuit.manualCocoa=Cocoa Plantation
-circuit.manualShroom=Shroom Farm
-errors.noFertilizer.desc=No Fertilizer
-errors.noFertilizer.help=Farms require fertilizer for function. Compost is insufficient.
-errors.noFarmland.desc=No Farmland
-errors.noFarmland.help=Smooth sandstone, bricks or stone bricks create a platform the farm will build on.
-errors.noLiquid.desc=No Water
-errors.noLiquid.help=Depending on rainfall, temperature and humidity farms need to be supplied with varying amounts of water.
-gui.hydration=Hydration Required
-gui.hydr.heat=By Heat
-gui.hydr.humid=By Humidity
-gui.hydr.rainfall=By Rainfall
-gui.hydr.overall=Overall
-hints.farmland.tag=Lay out your farmland!
-hints.farmland.desc=Smooth sandstone, bricks or stone bricks create a platform the farm will build on.
-hints.gearbox.tag=Supply power!
-hints.gearbox.desc=Use gearboxes to attach engines or power lines to your farm.
-hints.valve.tag=Supply water!
-hints.valve.desc=Almost all farms require water. Use valve blocks for automation.
-hints.fertilizer.tag=Fertilizer needed!
-hints.fertilizer.desc=All farms need fertilizer to work. Compost or mulch will not suffice.
-hints.hatch.tag=Batten down the hatches!
-hints.hatch.desc=Hatches are a pipe or tube's best friend. Use them to automate transport.
-hints.circuitboard.tag=Program your farms!
-hints.circuitboard.desc=Use a soldering iron to turn your tree farm into any kind of farm you like.
-hints.manualfarms.tag=Manual farms!
-hints.manualfarms.desc=Apart from the managed farms there are manual farms which will only maintain the farm, but not build it.
-hints.farmgui.tag=Soil goes left, seeds go right!
-hints.farmgui.desc=Soil goes into the left slots, seeds or saplings into the right slots of the reservoir on the top right part.
-layout.farms.managed=Managed Farms
-layout.farms.manual=Manual Farms
-tile.ffarm.0=Farm Block
-tile.ffarm.2=Farm Gearbox
-tile.ffarm.3=Farm Hatch
-tile.ffarm.4=Farm Valve
-tile.ffarm.5=Farm Control
-trigger.lowSoil=Soil
-trigger.lowLiquid=Water Tank
-trigger.lowFertilizer=Fertilizer
-usage.farms.managed=Managed Farm
-usage.farms.manual=Manual Farm
+for.circuit.managedArboreal=樹木園
+for.circuit.managedCereal=穀物農場
+for.circuit.managedInfernal=ネザー農場
+for.circuit.managedPeat=泥炭地
+for.circuit.managedShroom=キノコ農場
+for.circuit.managedVegetable=野菜農場
+for.circuit.managedEnder=エンダー農場
+for.circuit.manualCereal=バニラ穀物農場
+for.circuit.manualCocoa=カカオ農園
+for.circuit.manualGourd=ウリ農場
+for.circuit.manualOrchard=果樹園
+for.circuit.manualPeat=泥炭地
+for.circuit.manualPoales=サトウキビ農場
+for.circuit.manualRubber=ゴム農園
+for.circuit.manualShroom=キノコ農場
+for.circuit.manualSucculent=サボテン農場
+for.circuit.manualVegetable=野菜農場
+for.circuit.manualIC2Crop=IC2作物農場
+
+for.gui.farm.title=農場
+for.gui.hydr.heat=温度補正
+for.gui.hydr.humid=湿度補正
+for.gui.hydr.overall=合計
+for.gui.hydr.rainfall=降水補正
+for.gui.hydration=必要水量
+
+for.hints.circuitboard.desc=半田ごてを使えば、樹木園を好きな種類の農場へと変更することができます。
+for.hints.circuitboard.tag=農場をプログラムしよう！
+for.hints.farmgui.desc=右上の貯蔵スペースでは、左のスロットに土壌を、右のスロットに種や苗木を入れます。
+for.hints.farmgui.tag=土は左、種は右！
+for.hints.farmland.desc=滑らかな砂岩、レンガ、または石レンガを敷くことで、農場が構築される土台を作れます。
+for.hints.farmland.tag=農地を広げよう！
+for.hints.fertilizer.desc=すべての農場の稼働には化学肥料が必要です。堆肥やマルチング材では代わりになりません。
+for.hints.fertilizer.tag=化学肥料が必要！
+for.hints.gearbox.desc=ファームギアボックスを使って、エンジンやエネルギー配線を農場に接続します。
+for.hints.gearbox.tag=動力を供給しよう！
+for.hints.hatch.desc=ファームハッチはパイプやチューブの良き相棒です。搬出入の自動化に活用しましょう。
+for.hints.hatch.tag=ハッチを活用しよう！
+for.hints.manualfarms.desc=管理型農場とは別に、農地の構築は行わず維持・収穫のみを行う手動型農場もあります。
+for.hints.manualfarms.tag=手動型農場！
+for.hints.valve.desc=ほとんどの農場には水が必要です。ファームバルブを使って給水を自動化しましょう。
+for.hints.valve.tag=水を供給しよう！
+
+for.trigger.lowFertilizer=化学肥料
+for.trigger.lowLiquid=水タンク
+for.trigger.lowSoil=土壌
+
+tile.for.ffarm.name=ファームブロック
+tile.for.ffarm.0.name=ファームブロック
+tile.for.ffarm.2.name=ファームギアボックス
+tile.for.ffarm.3.name=ファームハッチ
+tile.for.ffarm.4.name=ファームバルブ
+tile.for.ffarm.5.name=ファームコントロール
+
+tile.for.mushroom.name=キノコ
+tile.for.mushroom.0.name=キノコ
+tile.for.mushroom.1.name=キノコ
 
 ####################
 # LEPIDOPTEROLOGY
 ####################
 
-gui.flutterlyzer.help=Supply butterfly and provide honey or honeydew as a pacifier.
-gui.loot.butterfly=Possible Butterfly Loot
-gui.loot.caterpillar=Possible Caterpillar Loot
-item.butterfly=Butterfly
-item.moth=Moth
-item.flutterlyzer=Flutterlyzer
-storage.backpack.lepidopterist=Lepidopterist's Backpack
+item.for.serumGE.name=血清
+item.for.caterpillarGE.name=毛虫
+item.for.butterflyGE.name=蝶
+entity.Forestry.butterflyGE.name=蝶
+
+for.chat.command.forestry.butterfly.desc=- %s : 蝶コマンド
+for.chat.command.forestry.butterfly.help=蝶に関する各種コマンドです。
+for.chat.command.forestry.butterfly.format=書式: /%s <sub-command>
+
+for.chat.command.forestry.butterfly.kill.desc=- %s : すべての蝶を除去
+for.chat.command.forestry.butterfly.kill.help=読み込み済みチャンク内のすべての蝶を除去します。
+for.chat.command.forestry.butterfly.kill.format=書式: /%s [<dimension#>]
+
+for.butterflies.hybrid=交雑種: %PRIMARY-%SECONDARY
+
+for.butterflies.species.geometridae.brimstone=キバネエダシャク
+for.butterflies.species.geometridae.latticeHeath=アミメエダシャク
+for.butterflies.species.nymphalidae.blueDuke=ブルードューク
+for.butterflies.species.nymphalidae.blueMorphoM=メネラウスモルフォ
+for.butterflies.species.nymphalidae.blueMorphoP=ペレイデスモルフォ
+for.butterflies.species.nymphalidae.blueMorphoR=レテノールモルフォ
+for.butterflies.species.nymphalidae.blueWing=アオバタテハ
+for.butterflies.species.nymphalidae.comma=シータテハ
+for.butterflies.species.nymphalidae.dianaFritillary=ダイアナヒョウモン
+for.butterflies.species.nymphalidae.glasswing=スカシマダラ
+for.butterflies.species.nymphalidae.glassyTiger=アサギマダラ
+for.butterflies.species.nymphalidae.leopardLacewing=ハレギチョウ
+for.butterflies.species.nymphalidae.malachite=マラカイトタテハ
+for.butterflies.species.nymphalidae.monarch=オオカバマダラ
+for.butterflies.species.nymphalidae.paintedBeauty=アメリカヒメアカタテハ
+for.butterflies.species.nymphalidae.postman=ベニモンドクチョウ
+for.butterflies.species.nymphalidae.speckledWood=マダラジャノメ
+for.butterflies.species.nymphalidae.speckledWoodC=カナリアマダラジャノメ
+for.butterflies.species.nymphalidae.speckledWoodM=マデイラマダラジャノメ
+for.butterflies.species.papilionidae.emeraldPeacock=ルリオビアゲハ
+for.butterflies.species.papilionidae.swallowtailB=アメリカキアゲハ
+for.butterflies.species.papilionidae.swallowtailC=アフリカオナシアゲハ
+for.butterflies.species.papilionidae.swallowtailS=アオジャコウアゲハ
+for.butterflies.species.papilionidae.swallowtailT=トアスアゲハ
+for.butterflies.species.papilionidae.swallowtailZ=ゼブラタイマイ
+for.butterflies.species.pieridae.brimstone=ヤマキチョウ
+for.butterflies.species.pieridae.cabbageWhite=モンシロチョウ
+for.butterflies.species.pieridae.gozoraAzure=ゴゾラルリシジミ
+for.butterflies.species.pieridae.orangeTip=ツマキチョウ
+for.butterflies.species.pieridae.palaenoSulphur=ミヤマモンキチョウ
+for.butterflies.species.pieridae.postillion=ヨーロッパモンキチョウ
+for.butterflies.species.pieridae.reseda=チョウセンシロチョウ
+for.butterflies.species.pieridae.springAzure=ルリシジミ
+for.butterflies.species.saturniidae.atlas=ヨナグニサン
+
+for.gui.flutterlyzer=蝶分析器
+for.gui.flutterlyzer.help=蝶を置き、餌として蜂蜜か甘露を与えます。
+for.gui.loot.butterfly=蝶のドロップ品
+for.gui.loot.caterpillar=毛虫のドロップ品
+
+for.lepidopterology.effect.none=なし
+
+item.for.butterfly.name=蝶
+item.for.flutterlyzer.name=蝶分析器
+item.for.lepidopteristBag.name=鱗翅類学者のバックパック
+item.for.moth.name=蛾
 tile.for.lepidopterology.name=鱗翅類学者のチェスト
 tile.for.lepidopterology.0.name=鱗翅類学者のチェスト
 
@@ -916,32 +1655,335 @@ tile.for.lepidopterology.0.name=鱗翅類学者のチェスト
 # MAIL
 ####################
 
-chat.mail.no_mailbox=Recipient has no mailbox.
-chat.mail.not_mailable=Letter is not sendable.
-chat.mail.not_postpaid=Letter is not sufficiently stamped.
-chat.mail.mailbox_full=Recipient's mailbox is full.
-chat.mail.already_mailed=Cannot resend letter.
-chat.mail.response_not_mailable=Trade station cannot send the response letter. You need to have a mailbox to deliver to.
-chat.mail.insufficient_offer=Trade station demands more.
-chat.mail.insufficient_trade_good=Trade station has run out of supplies.
-chat.mail.insufficient_buffer=Trade station is full.
-chat.mail.insufficient_paper=Trade station ran out of paper.
-chat.mail.insufficient_stamps=Trade station ran out of stamps.
-chat.mail.ok=Trade is available.
-chat.mail.wrongstacksize=Can only write one letter at a time.
-gui.mail.catalogue.close=Close
-gui.mail.catalogue.trade=Trade
-gui.mail.filter.all=All
-gui.mail.filter.online=Online
-gui.mail.filter.offline=Offline
-gui.mail.willtrade=%s will trade
-gui.mail.address.copy=Use
-gui.mail.tradefor=for
-gui.mail.notrades=No trades available.
-item.catalogue=Catalogue
+for.chat.mail.already_mailed=手紙の再発送はできません。
+
+for.chat.command.forestry.mail.desc=- %s : 郵便システムコマンド
+for.chat.command.forestry.mail.help=郵便システムに関する各種コマンドです。
+for.chat.command.forestry.mail.format=書式: /%s <sub-command>
+
+for.chat.command.forestry.mail.trades.desc=- %s : 全トレードステーション一覧
+for.chat.command.forestry.mail.trades.help=すべてのトレードステーションと利用可能な取引を一覧表示します。
+for.chat.command.forestry.mail.trades.format=書式: /%s
+
+for.chat.command.forestry.mail.virtualize.desc=- %s : 指定したトレードステーションの仮想モードを切り替え
+for.chat.command.forestry.mail.virtualize.help=指定したトレードステーションの仮想モードを切り替えます。このモードではアイテムを消費しません。
+for.chat.command.forestry.mail.virtualize.format=書式: /%s <trade-station-name>
+for.chat.command.forestry.mail.virtualize.no_tradestation='%s' という名前のトレードステーションは見つかりませんでした。
+for.chat.command.forestry.mail.virtualize.set='%s' の仮想モードを %s に設定しました。
+
+for.chat.mail.insufficient_buffer=トレードステーションは満杯です。
+for.chat.mail.insufficient_offer=トレードステーションはより多くを要求しています。
+for.chat.mail.insufficient_paper=トレードステーションの用紙が切れています。
+for.chat.mail.insufficient_stamps=トレードステーションの切手が切れています。
+for.chat.mail.insufficient_trade_good=トレードステーションは品切れです。
+for.chat.mail.mailbox_full=受信者の郵便箱がいっぱいです。
+for.chat.mail.not_mailable=手紙を送れません。
+for.chat.mail.not_postpaid=切手が不足しています。
+for.chat.mail.no_mailbox=受信者は郵便箱を持っていません。
+for.chat.mail.ok=取引可能です。
+for.chat.mail.response_not_mailable=トレードステーションが返信の手紙を送れません。配達先の郵便箱を設置してください。
+for.chat.mail.wrongstacksize=手紙は一度に1通しか書けません。
+
+for.gui.mail.address.copy=使用
+for.gui.mail.catalogue.close=閉じる
+for.gui.mail.catalogue.trade=取引
+for.gui.mail.filter.all=すべて
+for.gui.mail.filter.offline=オフライン
+for.gui.mail.filter.online=オンライン
+for.gui.mail.notrades=利用可能な取引はありません。
+for.gui.mail.tradefor=対価:
+for.gui.mail.willtrade=%s の取引内容
+
+item.for.catalogue.name=カタログ
 
 ####################
 # PIPES
 ####################
 
 item.PipeItemsPropolis.name=養蜂家のパイプ
+
+####################
+# PLUGINS
+####################
+for.plugin.core.description=Forestryの中核機能です。他のすべてのプラグインに必要です。
+for.plugin.fluids.description=液体、液体ブロック、および液体容器を追加します。
+for.plugin.apiculture.description=蜂、養蜂、および蜂の生産物を追加します。ワールド生成に影響します。
+for.plugin.arboriculture.description=追加の樹種と関連アイテムを追加します。
+for.plugin.energy.description=複数種類のRFエンジンを追加します。
+for.plugin.factory.description=クラフト・生産・加工を行う多種多様な機械を追加します。
+for.plugin.farming.description=様々な生産物に対応した自動農場と収穫機能を追加します。
+for.plugin.food.description=食料を追加します。
+for.plugin.lepidopterology.description=蝶を追加します。きらびやかです。
+for.plugin.mail.description=Forestryの郵便・交易システムを追加します。
+for.plugin.storage.description=バックパックと木箱を追加します。
+
+for.plugin.buildcraft6.description=BuildCraft 6 用の互換プラグインです。
+for.plugin.pipes.description=養蜂プラグインが有効で BuildCraft 6 が導入されている場合、養蜂家のパイプを追加します。
+for.plugin.ic2.description=IC2 用の互換プラグインです。電力変換用の電気エンジンとバイオ発電機を追加します。
+for.plugin.natura.description=Natura 用の互換プラグインです。Natura の苗木を農場で栽培できるようにします。
+for.plugin.ee2.description=Equivalent Exchange 2 用の互換プラグインです。Omega系統の蜂を有効にします。養蜂プラグインが必要です。
+for.plugin.ee3.description=Equivalent Exchange 3 用の互換プラグインです。
+for.plugin.farmcraftory.description=FarmCraftory との互換性を有効にします。農場に作物や野菜を追加します。
+for.plugin.biomesoplenty.description=Biomes O Plenty 用の互換プラグインです。BoP の苗木を農場で栽培できるようにします。
+for.plugin.extrautilities.description=Extra Utilities 用の互換プラグインです。エンダーリリーを農場で栽培できるようにします。
+for.plugin.harvestcraft.description=HarvestCraft 用の互換プラグインです。HarvestCraft の植物や樹木を農場で栽培できるようにします。
+for.plugin.magicalcrops.description=Magical Crops 用の互換プラグインです。
+for.plugin.chisel.description=Chisel 用の互換プラグインです。ワールド生成ブロックをバックパックの対象に追加します。
+for.plugin.plantmegapack.description=Plant Mega Pack 用の互換プラグインです。
+for.plugin.witchery.description=Witchery 用の互換プラグインです。
+for.plugin.agricraft.description=AgriCraft 用の互換プラグインです。
+for.plugin.enderIO.description=EnderIO 用の互換プラグインです。
+for.plugin.immersiveengineering.description=Immersive Engineering 用の互換プラグインです。
+for.plugin.growthcraft.description=GrowthCraft 用の互換プラグインです。
+for.plugin.erebus.description=Erebus 用の互換プラグインです。
+for.plugin.rotarycraft.description=RotaryCraft 用の互換プラグインです。
+for.plugin.minefactoryreloaded.description=MineFactoryReloaded 用の互換プラグインです。
+for.plugin.etfuturum.description=EtFuturumRequiem 用の互換プラグインです。
+
+####################
+# CONFIG FILES
+####################
+
+for.config.performance=パフォーマンス
+for.config.performance.particleFX=パーティクル効果
+for.config.performance.particleFX.comment=パーティクル効果を有効にします。ForestryはMinecraftのビデオ設定におけるパーティクル表示設定に従います。
+for.config.performance.backpacks.resupply=バックパックの補充機能
+for.config.performance.backpacks.resupply.comment=バックパックの自動補充を有効にします。負荷の高いサーバーではfalseに設定することを推奨します。
+
+for.config.world.generate=ワールド生成
+
+for.config.world.generate.retrogen.normal=レトロジェン
+for.config.world.generate.retrogen.normal.comment=MOD導入前に生成されたチャンクにもForestryのワールド生成を行います。
+for.config.world.generate.retrogen.forced=強制レトロジェン
+for.config.world.generate.retrogen.forced.comment=すでに生成済みかどうかに関わらず、すべてのチャンクにForestryのワールド生成を行います。
+
+for.config.world.generate.ore.apatite=リン灰石鉱石の生成
+for.config.world.generate.ore.apatite.comment=ワールド内にリン灰石鉱石ブロックを生成します。
+for.config.world.generate.ore.copper=銅鉱石の生成
+for.config.world.generate.ore.copper.comment=ワールド内に銅鉱石ブロックを生成します。
+for.config.world.generate.ore.tin=スズ鉱石の生成
+for.config.world.generate.ore.tin.comment=ワールド内にスズ鉱石ブロックを生成します。
+
+for.config.world.generate.beehives.amount=蜂の巣の生成量
+for.config.world.generate.beehives.amount.comment=ワールド内に生成される蜂の巣の量を設定します。
+for.config.world.generate.beehives.debug=蜂の巣生成デバッグ
+for.config.world.generate.beehives.debug.comment=生成可能なすべての場所に蜂の巣を強制生成します。(ワールドが壊れます。開発者専用です。)
+
+for.config.world.generate.villagers=村人の生成
+for.config.world.generate.villagers.comment=Forestryの村人とその家を生成します。
+
+for.config.crafting=クラフト
+for.config.crafting.bronze=青銅のクラフト
+for.config.crafting.bronze.comment=青銅のクラフトレシピを有効にします。
+for.config.crafting.stamps.enabled=切手のクラフト
+for.config.crafting.stamps.enabled.comment=切手のクラフトレシピを有効にします。切手を通貨として使う場合は無効にしてください。
+for.config.crafting.stamps.disabled=無効化する切手
+for.config.crafting.stamps.disabled.comment=特定の切手のクラフトレシピを無効にします。
+
+for.config.tweaks=調整
+
+for.config.tweaks.gui.showBackpackDurability=バックパックの収納量を示す耐久値バーを表示します。
+for.config.tweaks.gui.mail.alert.enabled=郵便通知
+for.config.tweaks.gui.mail.alert.enabled.comment=新着郵便の通知ボックスを有効にします。
+for.config.tweaks.gui.mail.alert.xPosition=水平位置
+for.config.tweaks.gui.mail.alert.xPosition.comment=画面上の郵便通知ボックスの水平位置を設定します。
+for.config.tweaks.gui.mail.alert.yPosition=垂直位置
+for.config.tweaks.gui.mail.alert.yPosition.comment=画面上の郵便通知ボックスの垂直位置を設定します。
+
+for.config.tweaks.gui.tabs.hints=ヒント
+for.config.tweaks.gui.tabs.hints.comment=機械およびエンジンのGUIにヒントタブを有効にします。
+for.config.tweaks.gui.tabs.speed=タブ速度
+for.config.tweaks.gui.tabs.speed.comment=GUIサイドタブの開閉速度を設定します。
+for.config.tweaks.gui.tabs.energy=エネルギータブ
+for.config.tweaks.gui.tabs.energy.comment=エネルギーを消費する機械にエネルギー統計タブを表示します。
+
+for.config.tweaks.gui.tooltip.liquidamount=液体ツールチップ
+for.config.tweaks.gui.tooltip.liquidamount.comment=タンクのツールチップに液体量を表示します。
+
+for.config.tweaks.permissions=アクセス権限
+for.config.tweaks.permissions.comment=Forestryの機械に対するアクセス制限機能を有効にします。
+for.config.tweaks.version.check=バージョン確認
+for.config.tweaks.version.check.comment=アップデートおよびバージョン確認の通知を有効にします。
+
+for.config.tweaks.farms.size=農場サイズ
+for.config.tweaks.farms.size.comment=農地のサイズ倍率を設定します。
+for.config.tweaks.farms.square=正方形の農場
+for.config.tweaks.farms.square.comment=農場の形状をひし形ではなく正方形にします。
+for.config.tweaks.farms.enderlily=エンダーリリー農場対応
+for.config.tweaks.farms.enderlily.comment=ExtraUtilities のエンダーリリーの種に対する農場サポートを有効にします。
+for.config.tweaks.farms.magicalcrops=Magical Crops 農場対応
+for.config.tweaks.farms.magicalcrops.comment=Magical Crops に対する農場サポートを有効にします。
+
+for.config.genetics=遺伝学
+for.config.genetics.clear.invalid.chromosomes=無効な染色体をクリア
+for.config.genetics.clear.invalid.chromosomes.comment=無効な対立遺伝子を含む染色体を消去します。蜂アドオンを削除した後にセーブデータがクラッシュする場合に救済できることがあります。
+for.config.genetics.pollinate.vanilla.trees=バニラ樹木の受粉
+for.config.genetics.pollinate.vanilla.trees.comment=蜂・蝶・プレイヤーがバニラ樹木の葉を受粉できるようにします。無効の場合、バニラ樹木は受粉前に分析する必要があります。
+for.config.genetics.research.boost.multiplier=研究による突然変異倍率
+for.config.genetics.research.boost.multiplier.comment=研究机で発見した突然変異の発生確率に掛ける倍率を設定します。
+for.config.genetics.research.boost.max.percent=研究による突然変異上限
+for.config.genetics.research.boost.max.percent.comment=研究机での研究によって適用される突然変異率ブーストの最大パーセンテージを設定します。
+
+for.config.difficulty=難易度
+for.config.difficulty.game.mode=ゲームモード
+for.config.difficulty.game.mode.comment=好みのゲームモードを設定します。サーバーと一致していない場合、レシピの表示に不具合が生じることがあります。
+for.config.difficulty.recreate.definitions=定義ファイルを再生成
+for.config.difficulty.recreate.definitions.comment=config/forestry/gamemodes 内のゲームモード定義ファイルを強制的に再生成します。
+for.config.difficulty.loot.rare=レア戦利品
+for.config.difficulty.loot.rare.comment=Forestryによって生成されるダンジョン戦利品をより希少にします。
+
+for.config.structures=構造物
+for.config.structures.disabled=無効化する構造物
+for.config.structures.disabled.comment=無効にしたい特定の構造物を一覧で指定します。
+
+for.config.fluids=液体
+for.config.fluids.enable.format=%s の液体を有効にします。
+for.config.fluid.blocks=液体ブロック
+for.config.fluid.blocks.enable.format=%s のワールド内液体ブロックを有効にします。
+
+for.config.debug.enabled=デバッグモード
+for.config.debug.enabled.comment=デバッグモードを有効にします。(開発者専用です。)
+
+for.config.beekeeping.mode=養蜂モード
+for.config.beekeeping.mode.comment=養蜂モードを変更します。
+for.config.beekeeping.second.princess=2匹目の新女王バチ確率
+for.config.beekeeping.second.princess.comment=制限マップやスカイブロック向けに、2匹目の新女王バチがドロップする確率（パーセント）を設定します。
+for.config.beekeeping.flowers.accepted=認識される花
+for.config.beekeeping.flowers.accepted.comment=蜂が活動するために認識される花を指定します。1行ごとに 'modid:name:meta' の形式で記述します。メタデータをワイルドカードにする場合は 'modid:name' です。
+for.config.beekeeping.flowers.plantable=植えられる花
+for.config.beekeeping.flowers.plantable.comment=蜂によって周囲に植えられる花を指定します。ここに含まれる花は自動的に認識される花にもなります。1行ごとに 'modid:name:meta' の形式で記述します。ワイルドカードは 'modid:name' です。
+
+for.config.species.blacklist=種のブラックリスト
+for.config.species.blacklist.comment=ブラックリストに追加する種をUIDで1行ごとに指定します。
+
+for.config.butterfly.entities.spawn.limit=蝶のスポーン上限
+for.config.butterfly.entities.spawn.limit.comment=この上限に達すると蝶の自然スポーンが停止します。
+for.config.butterfly.entities.maximum=蝶の最大数
+for.config.butterfly.entities.maximum.comment=この上限に達すると新しい蝶はアイテム状態のままとなり飛び立たなくなります。
+for.config.butterfly.entities.pollination=蝶による受粉
+for.config.butterfly.entities.pollination.comment=蝶が葉を受粉できるようにします。
+for.config.butterfly.entities.disable.leaf.spawns=葉からの蝶スポーンを無効化
+for.config.butterfly.entities.disable.leaf.spawns.comment=Forestryの葉からランダムに蝶が自然発生するのを防ぎます。
+
+for.config.backpacks.item.stacks.format=%sのバックパックに追加するItemStackを 'modid:name:meta' の形式で記述します。メタデータをワイルドカードにする場合は 'modid:name' です。
+for.config.backpacks.ore.dict.format=%sのバックパックに追加する鉱石辞書名を 'oreDictName' の形式で記述します。
+
+for.config.gamemode=ゲームモード
+
+for.config.gamemode.energy.demand.modifier.comment=機械の稼働に必要なエネルギー量、および蓄積・入力の最大値を調整します。
+for.config.gamemode.farms.fertilizer.value.comment=農場で化学肥料1個が持続する時間を調整します。
+
+for.config.gamemode.fuel.ethanol.generator.comment=バイオ発電機でエタノールから得られるエネルギー量を調整します。
+for.config.gamemode.fuel.ethanol.combustion.comment=BuildCraftの燃焼エンジンでエタノールから得られるエネルギー量を調整します。
+for.config.gamemode.fuel.biomass.generator.comment=バイオ発電機でバイオマスから得られるエネルギー量を調整します。
+for.config.gamemode.fuel.biomass.biogas.comment=バイオガスエンジンでバイオマスから得られるエネルギー量を調整します。
+
+for.config.gamemode.recipe.output.fertilizer.apatite.comment=リン灰石を使うレシピで生成される化学肥料の個数を設定します。
+for.config.gamemode.recipe.output.fertilizer.ash.comment=灰を使うレシピで生成される化学肥料の個数を設定します。
+for.config.gamemode.recipe.output.compost.wheat.comment=小麦を使うレシピで生成される堆肥の個数を設定します。
+for.config.gamemode.recipe.output.compost.ash.comment=灰を使うレシピで生成される堆肥の個数を設定します。
+for.config.gamemode.recipe.output.humus.fertilizer.comment=化学肥料を使うレシピで生成される腐植土の個数を設定します。
+for.config.gamemode.recipe.output.humus.compost.comment=堆肥を使うレシピで生成される腐植土の個数を設定します。
+for.config.gamemode.recipe.output.bogearth.bucket.comment=バケツを使うレシピで生成される沼の土の個数を設定します。
+for.config.gamemode.recipe.output.bogearth.can.comment=缶・セル・カプセルを使うレシピで生成される沼の土の個数を設定します。
+for.config.gamemode.recipe.output.can.comment=スズ缶のレシピで生成される個数を設定します。
+for.config.gamemode.recipe.output.capsule.comment=蝋のカプセルのレシピで生成される個数を設定します。
+for.config.gamemode.recipe.output.refractory.comment=耐熱性カプセルのレシピで生成される個数を設定します。
+
+for.config.gamemode.fermenter.cycles.fertilizer.comment=化学肥料で発酵機が稼働できるサイクル数を調整します。
+for.config.gamemode.fermenter.cycles.compost.comment=堆肥で発酵機が稼働できるサイクル数を調整します。
+for.config.gamemode.fermenter.value.fertilizer.comment=化学肥料使用時に発酵機が1サイクルあたり生産するバイオマス量を調整します。
+for.config.gamemode.fermenter.value.compost.comment=堆肥使用時に発酵機が1サイクルあたり生産するバイオマス量を調整します。
+for.config.gamemode.fermenter.yield.sapling.comment=発酵機で苗木1個から得られるバイオマスの基本量を調整します(樹液量特性の影響を受けます)。
+for.config.gamemode.fermenter.yield.cactus.comment=発酵機でサボテン1個から得られるバイオマス量を調整します。
+for.config.gamemode.fermenter.yield.wheat.comment=発酵機で小麦1個から得られるバイオマス量を調整します。
+for.config.gamemode.fermenter.yield.cane.comment=発酵機でサトウキビ1個から得られるバイオマス量を調整します。
+for.config.gamemode.fermenter.yield.mushroom.comment=発酵機でキノコ1個から得られるバイオマス量を調整します。
+
+for.config.gamemode.squeezer.liquid.seed.comment=種1個から圧搾される種子油の量を調整します。他の素材もこれを基準にします。
+for.config.gamemode.squeezer.liquid.apple.comment=リンゴ1個から圧搾される果汁の量を調整します。他の素材もこれを基準にします。
+for.config.gamemode.squeezer.mulch.apple.comment=リンゴを圧搾した際のマルチング材生成確率を調整します。
+
+for.config.gamemode.energy.engine.clockwork.comment=クロックワークエンジンを有効にします。
+
+###################################
+# CUSTOM BEE AND TREE SPECIES NAMES
+###################################
+# 書式:
+# for.bees.custom.<type>.<species>=新しいカスタム蜂名
+# for.trees.custom.<type>.<species>=新しいカスタム樹木名
+# 例:
+# for.bees.custom.drone.forest=Forest 雄バチ
+# for.trees.custom.pollen.darkOak=新しいダークオークの花粉名
+# 蜂分析器/樹木分析器 書式:
+# for.bees.custom.beealyzer.<type>.<species>=新しいカスタム蜂種名
+# for.trees.custom.treealyzer.<type>.<species>=新しいカスタム樹種名
+# 例:
+# for.bees.custom.beealyzer.drone.forest=蜂分析器で使われる新しいForest雄バチの種名
+# for.trees.custom.treealyzer.pollen.darkOak=樹木分析器で使われる新しいダークオーク花粉の種名
+
+###################################
+# CUSTOM ALLELE ADJECTIVES
+###################################
+# forestry.allele.<adjective> を置き換えます
+#
+# 書式:
+# forestry.allele.<category>.<adjective>=新しいカスタム形容詞
+#
+# 利用可能なカテゴリと [形容詞]:
+# speed: 		[slowest, slower, slow, normal, fast, faster, fastest]
+# maturation: 	[slowest, slower, slow, normal, fast, faster, fastest]
+# flowering:	[slowest, slower, slow, normal, fast, faster, fastest, maximum]
+#
+# size: 		[smallest, smaller, average, large, larger, largest]
+# height: 		[smallest, smaller, average, large, larger, largest, gigantic]
+# territory:	[average, large, larger, largest]
+#
+# saplings: 	[lowest, lower, low, average, high, higher, highest]
+# yield: 		[lowest, lower, low, average, high, higher, highest]
+# sappiness:	[lowest, lower, low, average, high, higher, highest]
+#
+# 例:
+# forestry.allele.speed.slowest=forestry.allele.slowest を置き換える最遅の働きバチ速度用カスタム形容詞
+# forestry.allele.flowering.slowest=forestry.allele.slowest を置き換える最遅の受粉速度用カスタム形容詞
+# forestry.allele.yield.low=forestry.allele.low を置き換える低収穫量用カスタム形容詞
+
+###################################
+# CUSTOM TOOLTIPS
+###################################
+# 利用可能なカスタムツールチップ:
+# for.tooltip.worker.<speed adjective> (蜂の生産速度用)
+#
+# 例:
+# for.tooltip.worker.slowest=最も遅い働きバチ
+
+###################################
+# CUSTOM WOOD NAMES
+###################################
+#
+# 例:
+# tile.for.stairs.4.name=クリの階段
+# tile.for.planks.8.name=カポックの木材
+# tile.for.slab.5.name=ウェンジの木材ハーフブロック
+# tile.for.log.10.name=マホガニーの原木
+# tile.for.fences.0.name=カラマツのフェンス
+
+####################
+# NEI Categories
+####################
+
+nei.subsets.Forestry=Forestry
+nei.subsets.Forestry.Bees=蜂
+nei.subsets.Forestry.Bees.Combs=巣板
+nei.subsets.Forestry.Bees.Drones=雄バチ
+nei.subsets.Forestry.Bees.Princesses=新女王バチ
+nei.subsets.Forestry.Bees.Queens=女王バチ
+nei.subsets.Forestry.Blocks=ブロック
+nei.subsets.Forestry.Butterflies=蝶
+nei.subsets.Forestry.Butterflies.Butterflies=蝶
+nei.subsets.Forestry.Butterflies.Caterpillars=毛虫
+nei.subsets.Forestry.Butterflies.Serums=血清
+nei.subsets.Forestry.Items=アイテム
+nei.subsets.Forestry.Trees=樹木
+nei.subsets.Forestry.Trees.Pollen=花粉
+nei.subsets.Forestry.Trees.Saplings=苗木
