@@ -303,11 +303,13 @@ public class BeeHelper extends SpeciesRoot implements IBeeRoot {
 
     @Override
     public void setBeekeepingMode(World world, String name) {
-        IBeekeepingMode previousMode = activeBeekeepingMode;
+        IApiaristTracker tracker = getBreedingTracker(world, null);
+        // activeBeekeepingMode is reset on every world load, so compare against the saved name instead
+        String previousName = tracker.getModeName();
         activeBeekeepingMode = getBeekeepingMode(name);
-        getBreedingTracker(world, null).setModeName(name);
+        tracker.setModeName(name);
 
-        if (!world.isRemote && previousMode != null && previousMode != activeBeekeepingMode) {
+        if (!world.isRemote && previousName != null && !previousName.isEmpty() && !previousName.equals(name)) {
             for (Object playerObject : FMLCommonHandler.instance().getMinecraftServerInstance()
                     .getConfigurationManager().playerEntityList) {
                 EntityPlayer player = (EntityPlayer) playerObject;
