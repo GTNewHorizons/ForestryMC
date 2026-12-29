@@ -176,6 +176,10 @@ public class ContainerWorktable extends ContainerTile<TileWorktable> implements 
 
     @Override
     public void handleSelectionRequest(EntityPlayerMP player, PacketGuiSelectRequest packet) {
+        if (!canAccess(player)) {
+            return;
+        }
+
         int primary = packet.getPrimaryIndex();
         int secondary = packet.getSecondaryIndex();
 

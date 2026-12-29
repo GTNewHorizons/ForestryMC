@@ -14,6 +14,7 @@ import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.item.ItemStack;
 import net.minecraft.tileentity.TileEntity;
 
+import forestry.core.circuits.ISolderingIron;
 import forestry.core.gui.IContainerSocketed;
 import forestry.core.network.DataInputStreamForestry;
 import forestry.core.network.IForestryPacketServer;
@@ -33,6 +34,9 @@ public class PacketSolderingIronClick extends PacketSlotClick implements IForest
             return;
         }
         ItemStack itemstack = player.inventory.getItemStack();
+        if (itemstack == null || !(itemstack.getItem() instanceof ISolderingIron)) {
+            return;
+        }
 
         ((IContainerSocketed) player.openContainer).handleSolderingIronClickServer(getSlot(), player, itemstack);
     }

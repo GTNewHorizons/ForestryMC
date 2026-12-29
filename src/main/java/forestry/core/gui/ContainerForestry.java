@@ -93,7 +93,7 @@ public abstract class ContainerForestry extends Container {
         return SlotUtil.transferStackInSlot(inventorySlots, player, slotIndex);
     }
 
-    protected abstract boolean canAccess(EntityPlayer player);
+    public abstract boolean canAccess(EntityPlayer player);
 
     protected final void sendPacketToCrafters(IForestryPacketClient packet) {
         for (Object crafter : crafters) {
