@@ -59,7 +59,7 @@ public abstract class ContainerTile<T extends TileEntity> extends ContainerFores
     }
 
     @Override
-    protected final boolean canAccess(EntityPlayer player) {
+    public final boolean canAccess(EntityPlayer player) {
         return player != null && accessHandler.allowsAlteration(player);
     }
 

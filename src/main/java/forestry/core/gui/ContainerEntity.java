@@ -46,7 +46,7 @@ public class ContainerEntity<T extends Entity & IInventory> extends ContainerFor
     }
 
     @Override
-    protected final boolean canAccess(EntityPlayer player) {
+    public final boolean canAccess(EntityPlayer player) {
         return player != null && accessHandler.allowsAlteration(player);
     }
 
