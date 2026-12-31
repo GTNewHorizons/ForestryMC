@@ -87,12 +87,16 @@ public class MultiblockRegistry {
      * @param world      The world containing the multiblock
      * @param controller The dirty controller
      */
-    public static void addDirtyController(World world, IMultiblockControllerInternal controller) {
-        if (registries.containsKey(world)) {
-            registries.get(world).addDirtyController(controller);
+    public static void addDirtyController(World world, MultiblockControllerBase controller) {
+
+        MultiblockWorldRegistry registry = registries.get(world);
+
+        if (registry != null) {
+            registry.addDirtyController(controller);
         } else {
-            throw new IllegalArgumentException(
-                    "Adding a dirty controller to a world that has no registered controllers!");
+            Log.warning(
+                    "Attempted to add dirty controller to an unregistered world. Dimension: %d",
+                    world.provider.dimensionId);
         }
     }
 
