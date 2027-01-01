@@ -14,6 +14,7 @@ import java.util.Collections;
 import java.util.Locale;
 import java.util.Map.Entry;
 
+import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
@@ -302,8 +303,19 @@ public class BeeHelper extends SpeciesRoot implements IBeeRoot {
 
     @Override
     public void setBeekeepingMode(World world, String name) {
+        IApiaristTracker tracker = getBreedingTracker(world, null);
+        // activeBeekeepingMode is reset on every world load, so compare against the saved name instead
+        String previousName = tracker.getModeName();
         activeBeekeepingMode = getBeekeepingMode(name);
-        getBreedingTracker(world, null).setModeName(name);
+        tracker.setModeName(name);
+
+        if (!world.isRemote && previousName != null && !previousName.isEmpty() && !previousName.equals(name)) {
+            for (Object playerObject : FMLCommonHandler.instance().getMinecraftServerInstance()
+                    .getConfigurationManager().playerEntityList) {
+                EntityPlayer player = (EntityPlayer) playerObject;
+                getBreedingTracker(player.worldObj, player.getGameProfile()).synchToPlayer(player);
+            }
+        }
     }
 
     @Override
