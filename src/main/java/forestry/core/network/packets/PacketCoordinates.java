@@ -75,6 +75,6 @@ public abstract class PacketCoordinates extends ForestryPacket implements ILocat
     }
 
     public final TileEntity getTarget(World world) {
-        return world.getTileEntity(posX, posY, posZ);
+        return world.blockExists(posX, posY, posZ) ? world.getTileEntity(posX, posY, posZ) : null;
     }
 }

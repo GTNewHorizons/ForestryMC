@@ -35,6 +35,7 @@ public class GuiTradeName extends GuiForestry<ContainerTradeName, TileTrader> {
         super.initGui();
 
         addressNameField = new GuiTextField(this.fontRendererObj, guiLeft + 44, guiTop + 39, 90, 14);
+        addressNameField.setMaxStringLength(TileTrader.MAX_NAME_LENGTH);
         if (container.getAddress() != null) {
             addressNameField.setText(container.getAddress().getName());
         }
